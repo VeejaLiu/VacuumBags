@@ -179,7 +179,7 @@ Mods: {
 			}
 
 			BagBlack: {
-				DisplayName: Sac (Noir)
+				DisplayName: Sac (noir)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -199,7 +199,7 @@ Mods: {
 			}
 
 			BagBrown: {
-				DisplayName: Sac (Marron)
+				DisplayName: Sac (marron)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -209,7 +209,7 @@ Mods: {
 			}
 
 			BagGray: {
-				DisplayName: Sac (Gris)
+				DisplayName: Sac (gris)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -219,7 +219,7 @@ Mods: {
 			}
 
 			BagGreen: {
-				DisplayName: Sac (Vert)
+				DisplayName: Sac (vert)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -229,7 +229,7 @@ Mods: {
 			}
 
 			BagOrange: {
-				DisplayName: Sac (Orange)
+				DisplayName: Sac (orange)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -239,7 +239,7 @@ Mods: {
 			}
 
 			BagPink: {
-				DisplayName: Sac (Rose)
+				DisplayName: Sac (rose)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -259,7 +259,7 @@ Mods: {
 			}
 
 			BagRed: {
-				DisplayName: Sac (Rouge)
+				DisplayName: Sac (rouge)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -269,7 +269,7 @@ Mods: {
 			}
 
 			BagWhite: {
-				DisplayName: Sac (Blanc)
+				DisplayName: Sac (blanc)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -279,7 +279,7 @@ Mods: {
 			}
 
 			BagYellow: {
-				DisplayName: Sac (Jaune)
+				DisplayName: Sac (jaune)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -289,7 +289,7 @@ Mods: {
 			}
 
 			BannerBag: {
-				DisplayName: Sac bannière
+				DisplayName: Sac à bannières
 				Tooltip:
 					'''
 					Stocke automatiquement les bannières.
@@ -304,13 +304,13 @@ Mods: {
 			}
 
 			BossBag: {
-				DisplayName: Sac de patron
+				DisplayName: Sac de butin de boss
 				Tooltip:
 					'''
 					Stocke automatiquement les sacs de boss, les trophées, les statues de boss et les objets cosmétiques de boss.
 					Une fois dans votre inventaire, le contenu du sac est disponible pour la fabrication.
 					Faites un clic droit pour ouvrir le sac.
-					Utilise la liste de contrôle du patron pour ajouter des éléments modifiés aux éléments autorisés si elle est activée.
+					Si Boss Checklist est activé, les objets de boss des autres mods sont également acceptés.
 					'''
 			}
 
@@ -339,7 +339,7 @@ Mods: {
 				DisplayName: Pyramide de Terre
 				Tooltip:
 					'''
-					Stocke automatiquement les éléments des Secrets des Ombres.
+					Stocke automatiquement les éléments de Secrets of the Shadows.
 					Une fois dans votre inventaire, le contenu du sac est disponible pour la fabrication.
 					Faites un clic droit pour ouvrir le sac.
 					'''
@@ -349,7 +349,7 @@ Mods: {
 				DisplayName: Essence de rassemblement
 				Tooltip:
 					'''
-					Stocke automatiquement les éléments de Stars Above.
+					Stocke automatiquement les éléments de The Stars Above.
 					Une fois dans votre inventaire, le contenu du sac est disponible pour la fabrication.
 					Faites un clic droit pour ouvrir le sac.
 					'''
@@ -459,7 +459,7 @@ Mods: {
 			}
 
 			PackBlack: {
-				DisplayName: Paquet (noir)
+				DisplayName: Sac à dos (noir)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -469,7 +469,7 @@ Mods: {
 			}
 
 			PackBlue: {
-				DisplayName: Pack (Bleu)
+				DisplayName: Sac à dos (bleu)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -479,7 +479,7 @@ Mods: {
 			}
 
 			PackBrown: {
-				DisplayName: Paquet (Marron)
+				DisplayName: Sac à dos (marron)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -489,7 +489,7 @@ Mods: {
 			}
 
 			PackGray: {
-				DisplayName: Pack (Gris)
+				DisplayName: Sac à dos (gris)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -499,7 +499,7 @@ Mods: {
 			}
 
 			PackGreen: {
-				DisplayName: Pack (Vert)
+				DisplayName: Sac à dos (vert)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -509,7 +509,7 @@ Mods: {
 			}
 
 			PackOrange: {
-				DisplayName: Paquet (Orange)
+				DisplayName: Sac à dos (orange)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -519,7 +519,7 @@ Mods: {
 			}
 
 			PackPink: {
-				DisplayName: Paquet (rose)
+				DisplayName: Sac à dos (rose)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -529,7 +529,7 @@ Mods: {
 			}
 
 			PackPurple: {
-				DisplayName: Pack (Violet)
+				DisplayName: Sac à dos (violet)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -539,7 +539,7 @@ Mods: {
 			}
 
 			PackRed: {
-				DisplayName: Pack (Rouge)
+				DisplayName: Sac à dos (rouge)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -549,7 +549,7 @@ Mods: {
 			}
 
 			PackWhite: {
-				DisplayName: Paquet (Blanc)
+				DisplayName: Sac à dos (blanc)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -559,7 +559,7 @@ Mods: {
 			}
 
 			PackYellow: {
-				DisplayName: Paquet (jaune)
+				DisplayName: Sac à dos (jaune)
 				Tooltip:
 					'''
 					Stocke automatiquement les articles déjà contenus dans le sac.
@@ -581,7 +581,7 @@ Mods: {
 			}
 
 			PortableStation: {
-				DisplayName: Station portative
+				DisplayName: Station portable
 				Tooltip:
 					'''
 					Stocke automatiquement les stations d'artisanat et les stations de buff.
@@ -669,36 +669,36 @@ Mods: {
 			}
 
 			OreBag: {
-				// DisplayName: Ore Bag
-				// Tooltip: ""
+				DisplayName: Sac de minerais
+				Tooltip: ""
 			}
 		}
 
 		Tiles: {
-			// BagBlack.MapEntry: Bag Black
-			// BagBlue.MapEntry: Bag Blue
-			// BagBrown.MapEntry: Bag Brown
-			// BagGray.MapEntry: Bag Gray
-			// BagGreen.MapEntry: Bag Green
-			// BagOrange.MapEntry: Bag Orange
-			// BagPink.MapEntry: Bag Pink
-			// BagPurple.MapEntry: Bag Purple
-			// BagRed.MapEntry: Bag Red
-			// BagWhite.MapEntry: Bag White
-			// BagYellow.MapEntry: Bag Yellow
-			// BannerBag.MapEntry: Banner Bag
-			// PackBlack.MapEntry: Pack Black
-			// PackBlue.MapEntry: Pack Blue
-			// PackBrown.MapEntry: Pack Brown
-			// PackGray.MapEntry: Pack Gray
-			// PackGreen.MapEntry: Pack Green
-			// PackOrange.MapEntry: Pack Orange
-			// PackPink.MapEntry: Pack Pink
-			// PackPurple.MapEntry: Pack Purple
-			// PackRed.MapEntry: Pack Red
-			// PackWhite.MapEntry: Pack White
-			// PackYellow.MapEntry: Pack Yellow
-			// PortableStation.MapEntry: Portable Station
+			BagBlack.MapEntry: Sac (noir)
+			BagBlue.MapEntry: Sac (bleu)
+			BagBrown.MapEntry: Sac (marron)
+			BagGray.MapEntry: Sac (gris)
+			BagGreen.MapEntry: Sac (vert)
+			BagOrange.MapEntry: Sac (orange)
+			BagPink.MapEntry: Sac (rose)
+			BagPurple.MapEntry: Sac (violet)
+			BagRed.MapEntry: Sac (rouge)
+			BagWhite.MapEntry: Sac (blanc)
+			BagYellow.MapEntry: Sac (jaune)
+			BannerBag.MapEntry: Sac à bannières
+			PackBlack.MapEntry: Sac à dos (noir)
+			PackBlue.MapEntry: Sac à dos (bleu)
+			PackBrown.MapEntry: Sac à dos (marron)
+			PackGray.MapEntry: Sac à dos (gris)
+			PackGreen.MapEntry: Sac à dos (vert)
+			PackOrange.MapEntry: Sac à dos (orange)
+			PackPink.MapEntry: Sac à dos (rose)
+			PackPurple.MapEntry: Sac à dos (violet)
+			PackRed.MapEntry: Sac à dos (rouge)
+			PackWhite.MapEntry: Sac à dos (blanc)
+			PackYellow.MapEntry: Sac à dos (jaune)
+			PortableStation.MapEntry: Station portable
 		}
 	}
 }

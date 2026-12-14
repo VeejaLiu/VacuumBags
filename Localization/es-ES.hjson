@@ -179,7 +179,7 @@ Mods: {
 			}
 
 			BagBlack: {
-				DisplayName: Bolsa (Negro)
+				DisplayName: Bolsa (negra)
 				Tooltip:
 					'''
 					Almacena automáticamente los artículos que ya están contenidos en la bolsa.
@@ -189,7 +189,7 @@ Mods: {
 			}
 
 			BagBlue: {
-				DisplayName: Bolsa (Azul)
+				DisplayName: Bolsa (azul)
 				Tooltip:
 					'''
 					Almacena automáticamente los artículos que ya están contenidos en la bolsa.
@@ -209,7 +209,7 @@ Mods: {
 			}
 
 			BagGray: {
-				DisplayName: Bolsa (Gris)
+				DisplayName: Bolsa (gris)
 				Tooltip:
 					'''
 					Almacena automáticamente los artículos que ya están contenidos en la bolsa.
@@ -249,7 +249,7 @@ Mods: {
 			}
 
 			BagPurple: {
-				DisplayName: Bolsa (púrpura)
+				DisplayName: Bolsa (morada)
 				Tooltip:
 					'''
 					Almacena automáticamente los artículos que ya están contenidos en la bolsa.
@@ -259,7 +259,7 @@ Mods: {
 			}
 
 			BagRed: {
-				DisplayName: Bolsa (Roja)
+				DisplayName: Bolsa (roja)
 				Tooltip:
 					'''
 					Almacena automáticamente los artículos que ya están contenidos en la bolsa.
@@ -269,7 +269,7 @@ Mods: {
 			}
 
 			BagWhite: {
-				DisplayName: Bolsa (Blanco)
+				DisplayName: Bolsa (blanca)
 				Tooltip:
 					'''
 					Almacena automáticamente los artículos que ya están contenidos en la bolsa.
@@ -289,7 +289,7 @@ Mods: {
 			}
 
 			BannerBag: {
-				DisplayName: Bolsa de pancarta
+				DisplayName: Bolsa de estandartes
 				Tooltip:
 					'''
 					Almacena pancartas automáticamente.
@@ -304,13 +304,13 @@ Mods: {
 			}
 
 			BossBag: {
-				DisplayName: Bolsa de jefe
+				DisplayName: Bolsa de botín de jefes
 				Tooltip:
 					'''
 					Almacena automáticamente bolsas de jefes, trofeos, estatuas de jefes y artículos cosméticos para jefes.
 					Cuando esté en su inventario, el contenido de la bolsa estará disponible para su elaboración.
 					Haga clic derecho para abrir la bolsa.
-					Utiliza Boss Checklist para agregar elementos modificados a los elementos permitidos si está habilitado.
+					Si Boss Checklist está activo, también se admiten objetos de jefes de otros mods.
 					'''
 			}
 
@@ -349,7 +349,7 @@ Mods: {
 				DisplayName: Esencia de reunión
 				Tooltip:
 					'''
-					Almacena automáticamente artículos de Stars Above.
+					Almacena automáticamente artículos de The Stars Above.
 					Cuando esté en su inventario, el contenido de la bolsa estará disponible para su elaboración.
 					Haga clic derecho para abrir la bolsa.
 					'''
@@ -459,7 +459,7 @@ Mods: {
 			}
 
 			PackBlack: {
-				DisplayName: Paquete (negro)
+				DisplayName: Mochila (negra)
 				Tooltip:
 					'''
 					Almacena automáticamente los artículos que ya están contenidos en la bolsa.
@@ -469,7 +469,7 @@ Mods: {
 			}
 
 			PackBlue: {
-				DisplayName: Paquete (azul)
+				DisplayName: Mochila (azul)
 				Tooltip:
 					'''
 					Almacena automáticamente los artículos que ya están contenidos en la bolsa.
@@ -479,7 +479,7 @@ Mods: {
 			}
 
 			PackBrown: {
-				DisplayName: Paquete (marrón)
+				DisplayName: Mochila (marrón)
 				Tooltip:
 					'''
 					Almacena automáticamente los artículos que ya están contenidos en la bolsa.
@@ -489,7 +489,7 @@ Mods: {
 			}
 
 			PackGray: {
-				DisplayName: Paquete (gris)
+				DisplayName: Mochila (gris)
 				Tooltip:
 					'''
 					Almacena automáticamente los artículos que ya están contenidos en la bolsa.
@@ -499,7 +499,7 @@ Mods: {
 			}
 
 			PackGreen: {
-				DisplayName: Paquete (verde)
+				DisplayName: Mochila (verde)
 				Tooltip:
 					'''
 					Almacena automáticamente los artículos que ya están contenidos en la bolsa.
@@ -509,7 +509,7 @@ Mods: {
 			}
 
 			PackOrange: {
-				DisplayName: Paquete (naranja)
+				DisplayName: Mochila (naranja)
 				Tooltip:
 					'''
 					Almacena automáticamente los artículos que ya están contenidos en la bolsa.
@@ -519,7 +519,7 @@ Mods: {
 			}
 
 			PackPink: {
-				DisplayName: Paquete (rosa)
+				DisplayName: Mochila (rosa)
 				Tooltip:
 					'''
 					Almacena automáticamente los artículos que ya están contenidos en la bolsa.
@@ -529,7 +529,7 @@ Mods: {
 			}
 
 			PackPurple: {
-				DisplayName: Paquete (púrpura)
+				DisplayName: Mochila (morada)
 				Tooltip:
 					'''
 					Almacena automáticamente los artículos que ya están contenidos en la bolsa.
@@ -539,7 +539,7 @@ Mods: {
 			}
 
 			PackRed: {
-				DisplayName: Paquete (rojo)
+				DisplayName: Mochila (roja)
 				Tooltip:
 					'''
 					Almacena automáticamente los artículos que ya están contenidos en la bolsa.
@@ -549,7 +549,7 @@ Mods: {
 			}
 
 			PackWhite: {
-				DisplayName: Paquete (blanco)
+				DisplayName: Mochila (blanca)
 				Tooltip:
 					'''
 					Almacena automáticamente los artículos que ya están contenidos en la bolsa.
@@ -559,7 +559,7 @@ Mods: {
 			}
 
 			PackYellow: {
-				DisplayName: Paquete (amarillo)
+				DisplayName: Mochila (amarilla)
 				Tooltip:
 					'''
 					Almacena automáticamente los artículos que ya están contenidos en la bolsa.
@@ -669,36 +669,36 @@ Mods: {
 			}
 
 			OreBag: {
-				// DisplayName: Ore Bag
-				// Tooltip: ""
+				DisplayName: Bolsa de minerales
+				Tooltip: ""
 			}
 		}
 
 		Tiles: {
-			// BagBlack.MapEntry: Bag Black
-			// BagBlue.MapEntry: Bag Blue
-			// BagBrown.MapEntry: Bag Brown
-			// BagGray.MapEntry: Bag Gray
-			// BagGreen.MapEntry: Bag Green
-			// BagOrange.MapEntry: Bag Orange
-			// BagPink.MapEntry: Bag Pink
-			// BagPurple.MapEntry: Bag Purple
-			// BagRed.MapEntry: Bag Red
-			// BagWhite.MapEntry: Bag White
-			// BagYellow.MapEntry: Bag Yellow
-			// BannerBag.MapEntry: Banner Bag
-			// PackBlack.MapEntry: Pack Black
-			// PackBlue.MapEntry: Pack Blue
-			// PackBrown.MapEntry: Pack Brown
-			// PackGray.MapEntry: Pack Gray
-			// PackGreen.MapEntry: Pack Green
-			// PackOrange.MapEntry: Pack Orange
-			// PackPink.MapEntry: Pack Pink
-			// PackPurple.MapEntry: Pack Purple
-			// PackRed.MapEntry: Pack Red
-			// PackWhite.MapEntry: Pack White
-			// PackYellow.MapEntry: Pack Yellow
-			// PortableStation.MapEntry: Portable Station
+			BagBlack.MapEntry: Bolsa (negra)
+			BagBlue.MapEntry: Bolsa (azul)
+			BagBrown.MapEntry: Bolsa (marrón)
+			BagGray.MapEntry: Bolsa (gris)
+			BagGreen.MapEntry: Bolsa (verde)
+			BagOrange.MapEntry: Bolsa (naranja)
+			BagPink.MapEntry: Bolsa (rosa)
+			BagPurple.MapEntry: Bolsa (morada)
+			BagRed.MapEntry: Bolsa (roja)
+			BagWhite.MapEntry: Bolsa (blanca)
+			BagYellow.MapEntry: Bolsa (amarilla)
+			BannerBag.MapEntry: Bolsa de estandartes
+			PackBlack.MapEntry: Mochila (negra)
+			PackBlue.MapEntry: Mochila (azul)
+			PackBrown.MapEntry: Mochila (marrón)
+			PackGray.MapEntry: Mochila (gris)
+			PackGreen.MapEntry: Mochila (verde)
+			PackOrange.MapEntry: Mochila (naranja)
+			PackPink.MapEntry: Mochila (rosa)
+			PackPurple.MapEntry: Mochila (morada)
+			PackRed.MapEntry: Mochila (roja)
+			PackWhite.MapEntry: Mochila (blanca)
+			PackYellow.MapEntry: Mochila (amarilla)
+			PortableStation.MapEntry: Estación portátil
 		}
 	}
 }

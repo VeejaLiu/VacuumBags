@@ -199,7 +199,7 @@ Mods: {
 			}
 
 			BagBrown: {
-				DisplayName: Borsa (Marrone)
+				DisplayName: Borsa (marrone)
 				Tooltip:
 					'''
 					Memorizza automaticamente gli oggetti già contenuti nella borsa.
@@ -269,7 +269,7 @@ Mods: {
 			}
 
 			BagWhite: {
-				DisplayName: Borsa (Bianco)
+				DisplayName: Borsa (bianca)
 				Tooltip:
 					'''
 					Memorizza automaticamente gli oggetti già contenuti nella borsa.
@@ -289,7 +289,7 @@ Mods: {
 			}
 
 			BannerBag: {
-				DisplayName: Borsa per striscioni
+				DisplayName: Borsa degli stendardi
 				Tooltip:
 					'''
 					Memorizza automaticamente i banner.
@@ -304,13 +304,13 @@ Mods: {
 			}
 
 			BossBag: {
-				DisplayName: Borsa del capo
+				DisplayName: Borsa del bottino dei boss
 				Tooltip:
 					'''
 					Memorizza automaticamente borse dei boss, trofei, statue dei boss e oggetti cosmetici.
 					Quando sei nel tuo inventario, il contenuto della borsa è disponibile per la creazione.
 					Fare clic con il tasto destro per aprire la borsa.
-					Utilizza l'elenco di controllo del boss per aggiungere elementi modificati agli elementi consentiti se è abilitato.
+					Se Boss Checklist è attivo, vengono accettati anche gli oggetti dei boss di altre mod.
 					'''
 			}
 
@@ -349,7 +349,7 @@ Mods: {
 				DisplayName: Essenza dell'incontro
 				Tooltip:
 					'''
-					Memorizza automaticamente gli articoli da Stars Above.
+					Memorizza automaticamente gli articoli da The Stars Above.
 					Quando sei nel tuo inventario, il contenuto della borsa è disponibile per la creazione.
 					Fare clic con il tasto destro per aprire la borsa.
 					'''
@@ -440,7 +440,7 @@ Mods: {
 				DisplayName: Tesseract di Loki
 				Tooltip:
 					'''
-					Memorizza automaticamente gli oggetti del torio.
+					Memorizza automaticamente gli oggetti di Thorium Mod.
 					Quando sei nel tuo inventario, il contenuto della borsa è disponibile per la creazione.
 					Fare clic con il tasto destro per aprire la borsa.
 					'''
@@ -459,7 +459,7 @@ Mods: {
 			}
 
 			PackBlack: {
-				DisplayName: Pacchetto (nero)
+				DisplayName: Zaino (nero)
 				Tooltip:
 					'''
 					Memorizza automaticamente gli oggetti già contenuti nella borsa.
@@ -469,7 +469,7 @@ Mods: {
 			}
 
 			PackBlue: {
-				DisplayName: Confezione (blu)
+				DisplayName: Zaino (blu)
 				Tooltip:
 					'''
 					Memorizza automaticamente gli oggetti già contenuti nella borsa.
@@ -479,7 +479,7 @@ Mods: {
 			}
 
 			PackBrown: {
-				DisplayName: Confezione (Marrone)
+				DisplayName: Zaino (marrone)
 				Tooltip:
 					'''
 					Memorizza automaticamente gli oggetti già contenuti nella borsa.
@@ -489,7 +489,7 @@ Mods: {
 			}
 
 			PackGray: {
-				DisplayName: Confezione (grigio)
+				DisplayName: Zaino (grigio)
 				Tooltip:
 					'''
 					Memorizza automaticamente gli oggetti già contenuti nella borsa.
@@ -499,7 +499,7 @@ Mods: {
 			}
 
 			PackGreen: {
-				DisplayName: Confezione (verde)
+				DisplayName: Zaino (verde)
 				Tooltip:
 					'''
 					Memorizza automaticamente gli oggetti già contenuti nella borsa.
@@ -509,7 +509,7 @@ Mods: {
 			}
 
 			PackOrange: {
-				DisplayName: Confezione (arancione)
+				DisplayName: Zaino (arancione)
 				Tooltip:
 					'''
 					Memorizza automaticamente gli oggetti già contenuti nella borsa.
@@ -519,7 +519,7 @@ Mods: {
 			}
 
 			PackPink: {
-				DisplayName: Confezione (rosa)
+				DisplayName: Zaino (rosa)
 				Tooltip:
 					'''
 					Memorizza automaticamente gli oggetti già contenuti nella borsa.
@@ -529,7 +529,7 @@ Mods: {
 			}
 
 			PackPurple: {
-				DisplayName: Confezione (viola)
+				DisplayName: Zaino (viola)
 				Tooltip:
 					'''
 					Memorizza automaticamente gli oggetti già contenuti nella borsa.
@@ -539,7 +539,7 @@ Mods: {
 			}
 
 			PackRed: {
-				DisplayName: Pacchetto (rosso)
+				DisplayName: Zaino (rosso)
 				Tooltip:
 					'''
 					Memorizza automaticamente gli oggetti già contenuti nella borsa.
@@ -549,7 +549,7 @@ Mods: {
 			}
 
 			PackWhite: {
-				DisplayName: Confezione (Bianco)
+				DisplayName: Zaino (bianco)
 				Tooltip:
 					'''
 					Memorizza automaticamente gli oggetti già contenuti nella borsa.
@@ -559,7 +559,7 @@ Mods: {
 			}
 
 			PackYellow: {
-				DisplayName: Confezione (giallo)
+				DisplayName: Zaino (giallo)
 				Tooltip:
 					'''
 					Memorizza automaticamente gli oggetti già contenuti nella borsa.
@@ -581,7 +581,7 @@ Mods: {
 			}
 
 			PortableStation: {
-				DisplayName: Stazione portatile
+				DisplayName: Postazione portatile
 				Tooltip:
 					'''
 					Memorizza automaticamente le stazioni di creazione e le stazioni di potenziamento.
@@ -669,36 +669,36 @@ Mods: {
 			}
 
 			OreBag: {
-				// DisplayName: Ore Bag
-				// Tooltip: ""
+				DisplayName: Borsa dei minerali
+				Tooltip: ""
 			}
 		}
 
 		Tiles: {
-			// BagBlack.MapEntry: Bag Black
-			// BagBlue.MapEntry: Bag Blue
-			// BagBrown.MapEntry: Bag Brown
-			// BagGray.MapEntry: Bag Gray
-			// BagGreen.MapEntry: Bag Green
-			// BagOrange.MapEntry: Bag Orange
-			// BagPink.MapEntry: Bag Pink
-			// BagPurple.MapEntry: Bag Purple
-			// BagRed.MapEntry: Bag Red
-			// BagWhite.MapEntry: Bag White
-			// BagYellow.MapEntry: Bag Yellow
-			// BannerBag.MapEntry: Banner Bag
-			// PackBlack.MapEntry: Pack Black
-			// PackBlue.MapEntry: Pack Blue
-			// PackBrown.MapEntry: Pack Brown
-			// PackGray.MapEntry: Pack Gray
-			// PackGreen.MapEntry: Pack Green
-			// PackOrange.MapEntry: Pack Orange
-			// PackPink.MapEntry: Pack Pink
-			// PackPurple.MapEntry: Pack Purple
-			// PackRed.MapEntry: Pack Red
-			// PackWhite.MapEntry: Pack White
-			// PackYellow.MapEntry: Pack Yellow
-			// PortableStation.MapEntry: Portable Station
+			BagBlack.MapEntry: Borsa (nera)
+			BagBlue.MapEntry: Borsa (blu)
+			BagBrown.MapEntry: Borsa (marrone)
+			BagGray.MapEntry: Borsa (grigia)
+			BagGreen.MapEntry: Borsa (verde)
+			BagOrange.MapEntry: Borsa (arancione)
+			BagPink.MapEntry: Borsa (rosa)
+			BagPurple.MapEntry: Borsa (viola)
+			BagRed.MapEntry: Borsa (rossa)
+			BagWhite.MapEntry: Borsa (bianca)
+			BagYellow.MapEntry: Borsa (gialla)
+			BannerBag.MapEntry: Borsa degli stendardi
+			PackBlack.MapEntry: Zaino (nero)
+			PackBlue.MapEntry: Zaino (blu)
+			PackBrown.MapEntry: Zaino (marrone)
+			PackGray.MapEntry: Zaino (grigio)
+			PackGreen.MapEntry: Zaino (verde)
+			PackOrange.MapEntry: Zaino (arancione)
+			PackPink.MapEntry: Zaino (rosa)
+			PackPurple.MapEntry: Zaino (viola)
+			PackRed.MapEntry: Zaino (rosso)
+			PackWhite.MapEntry: Zaino (bianco)
+			PackYellow.MapEntry: Zaino (giallo)
+			PortableStation.MapEntry: Postazione portatile
 		}
 	}
 }

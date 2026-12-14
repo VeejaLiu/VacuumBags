@@ -179,7 +179,7 @@ Mods: {
 			}
 
 			BagBlack: {
-				DisplayName: Tasche (Schwarz)
+				DisplayName: Tasche (schwarz)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -189,7 +189,7 @@ Mods: {
 			}
 
 			BagBlue: {
-				DisplayName: Tasche (Blau)
+				DisplayName: Tasche (blau)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -199,7 +199,7 @@ Mods: {
 			}
 
 			BagBrown: {
-				DisplayName: Tasche (Braun)
+				DisplayName: Tasche (braun)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -209,7 +209,7 @@ Mods: {
 			}
 
 			BagGray: {
-				DisplayName: Tasche (Grau)
+				DisplayName: Tasche (grau)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -219,7 +219,7 @@ Mods: {
 			}
 
 			BagGreen: {
-				DisplayName: Tasche (Grün)
+				DisplayName: Tasche (grün)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -229,7 +229,7 @@ Mods: {
 			}
 
 			BagOrange: {
-				DisplayName: Tasche (Orange)
+				DisplayName: Tasche (orange)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -239,7 +239,7 @@ Mods: {
 			}
 
 			BagPink: {
-				DisplayName: Tasche (Rosa)
+				DisplayName: Tasche (rosa)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -249,7 +249,7 @@ Mods: {
 			}
 
 			BagPurple: {
-				DisplayName: Tasche (Lila)
+				DisplayName: Tasche (lila)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -259,7 +259,7 @@ Mods: {
 			}
 
 			BagRed: {
-				DisplayName: Tasche (Rot)
+				DisplayName: Tasche (rot)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -269,7 +269,7 @@ Mods: {
 			}
 
 			BagWhite: {
-				DisplayName: Tasche (Weiß)
+				DisplayName: Tasche (weiß)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -279,7 +279,7 @@ Mods: {
 			}
 
 			BagYellow: {
-				DisplayName: Tasche (Gelb)
+				DisplayName: Tasche (gelb)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -304,13 +304,13 @@ Mods: {
 			}
 
 			BossBag: {
-				DisplayName: Boss-Tasche
+				DisplayName: Tasche für Bossbeute
 				Tooltip:
 					'''
 					Speichert automatisch Boss-Taschen, Trophäen, Boss-Statuen und kosmetische Boss-Drops.
 					Wenn Sie sich in Ihrem Inventar befinden, steht der Inhalt der Tasche zum Herstellen zur Verfügung.
 					Klicken Sie mit der rechten Maustaste, um die Tasche zu öffnen.
-					Verwendet die Boss-Checkliste, um modifizierte Elemente zu den zulässigen Elementen hinzuzufügen, sofern diese aktiviert ist.
+					Mit aktiviertem Boss Checklist werden auch passende Gegenstände aus anderen Mods erkannt.
 					'''
 			}
 
@@ -326,7 +326,7 @@ Mods: {
 			}
 
 			CalamitousCauldron: {
-				DisplayName: Unglücklicher Kessel
+				DisplayName: Kessel des Unheils
 				Tooltip:
 					'''
 					Speichert automatisch Gegenstände aus Calamity.
@@ -349,7 +349,7 @@ Mods: {
 				DisplayName: Essenz des Sammelns
 				Tooltip:
 					'''
-					Speichert automatisch Artikel von Stars Above.
+					Speichert automatisch Artikel von The Stars Above.
 					Wenn Sie sich in Ihrem Inventar befinden, steht der Inhalt der Tasche zum Herstellen zur Verfügung.
 					Klicken Sie mit der rechten Maustaste, um die Tasche zu öffnen.
 					'''
@@ -459,7 +459,7 @@ Mods: {
 			}
 
 			PackBlack: {
-				DisplayName: Packung (Schwarz)
+				DisplayName: Rucksack (schwarz)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -469,7 +469,7 @@ Mods: {
 			}
 
 			PackBlue: {
-				DisplayName: Packung (Blau)
+				DisplayName: Rucksack (blau)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -479,7 +479,7 @@ Mods: {
 			}
 
 			PackBrown: {
-				DisplayName: Packung (Braun)
+				DisplayName: Rucksack (braun)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -489,7 +489,7 @@ Mods: {
 			}
 
 			PackGray: {
-				DisplayName: Packung (Grau)
+				DisplayName: Rucksack (grau)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -499,7 +499,7 @@ Mods: {
 			}
 
 			PackGreen: {
-				DisplayName: Packung (Grün)
+				DisplayName: Rucksack (grün)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -509,7 +509,7 @@ Mods: {
 			}
 
 			PackOrange: {
-				DisplayName: Packung (Orange)
+				DisplayName: Rucksack (orange)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -519,7 +519,7 @@ Mods: {
 			}
 
 			PackPink: {
-				DisplayName: Packung (Rosa)
+				DisplayName: Rucksack (rosa)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -529,7 +529,7 @@ Mods: {
 			}
 
 			PackPurple: {
-				DisplayName: Packung (Lila)
+				DisplayName: Rucksack (lila)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -539,7 +539,7 @@ Mods: {
 			}
 
 			PackRed: {
-				DisplayName: Packung (Rot)
+				DisplayName: Rucksack (rot)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -549,7 +549,7 @@ Mods: {
 			}
 
 			PackWhite: {
-				DisplayName: Packung (Weiß)
+				DisplayName: Rucksack (weiß)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -559,7 +559,7 @@ Mods: {
 			}
 
 			PackYellow: {
-				DisplayName: Packung (Gelb)
+				DisplayName: Rucksack (gelb)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -581,7 +581,7 @@ Mods: {
 			}
 
 			PortableStation: {
-				DisplayName: Tragbare Station
+				DisplayName: Tragbare Werkstation
 				Tooltip:
 					'''
 					Speichert automatisch Handwerksstationen und Buff-Stationen.
@@ -669,36 +669,36 @@ Mods: {
 			}
 
 			OreBag: {
-				// DisplayName: Ore Bag
-				// Tooltip: ""
+				DisplayName: Erztasche
+				Tooltip: ""
 			}
 		}
 
 		Tiles: {
-			// BagBlack.MapEntry: Bag Black
-			// BagBlue.MapEntry: Bag Blue
-			// BagBrown.MapEntry: Bag Brown
-			// BagGray.MapEntry: Bag Gray
-			// BagGreen.MapEntry: Bag Green
-			// BagOrange.MapEntry: Bag Orange
-			// BagPink.MapEntry: Bag Pink
-			// BagPurple.MapEntry: Bag Purple
-			// BagRed.MapEntry: Bag Red
-			// BagWhite.MapEntry: Bag White
-			// BagYellow.MapEntry: Bag Yellow
-			// BannerBag.MapEntry: Banner Bag
-			// PackBlack.MapEntry: Pack Black
-			// PackBlue.MapEntry: Pack Blue
-			// PackBrown.MapEntry: Pack Brown
-			// PackGray.MapEntry: Pack Gray
-			// PackGreen.MapEntry: Pack Green
-			// PackOrange.MapEntry: Pack Orange
-			// PackPink.MapEntry: Pack Pink
-			// PackPurple.MapEntry: Pack Purple
-			// PackRed.MapEntry: Pack Red
-			// PackWhite.MapEntry: Pack White
-			// PackYellow.MapEntry: Pack Yellow
-			// PortableStation.MapEntry: Portable Station
+			BagBlack.MapEntry: Tasche (schwarz)
+			BagBlue.MapEntry: Tasche (blau)
+			BagBrown.MapEntry: Tasche (braun)
+			BagGray.MapEntry: Tasche (grau)
+			BagGreen.MapEntry: Tasche (grün)
+			BagOrange.MapEntry: Tasche (orange)
+			BagPink.MapEntry: Tasche (rosa)
+			BagPurple.MapEntry: Tasche (lila)
+			BagRed.MapEntry: Tasche (rot)
+			BagWhite.MapEntry: Tasche (weiß)
+			BagYellow.MapEntry: Tasche (gelb)
+			BannerBag.MapEntry: Bannertasche
+			PackBlack.MapEntry: Rucksack (schwarz)
+			PackBlue.MapEntry: Rucksack (blau)
+			PackBrown.MapEntry: Rucksack (braun)
+			PackGray.MapEntry: Rucksack (grau)
+			PackGreen.MapEntry: Rucksack (grün)
+			PackOrange.MapEntry: Rucksack (orange)
+			PackPink.MapEntry: Rucksack (rosa)
+			PackPurple.MapEntry: Rucksack (lila)
+			PackRed.MapEntry: Rucksack (rot)
+			PackWhite.MapEntry: Rucksack (weiß)
+			PackYellow.MapEntry: Rucksack (gelb)
+			PortableStation.MapEntry: Tragbare Werkstation
 		}
 	}
 }

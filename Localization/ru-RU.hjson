@@ -179,7 +179,7 @@ Mods: {
 			}
 
 			BagBlack: {
-				DisplayName: Сумка (черная)
+				DisplayName: Сумка (чёрная)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -189,7 +189,7 @@ Mods: {
 			}
 
 			BagBlue: {
-				DisplayName: Сумка (Синяя)
+				DisplayName: Сумка (синяя)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -199,7 +199,7 @@ Mods: {
 			}
 
 			BagBrown: {
-				DisplayName: Сумка (Коричневая)
+				DisplayName: Сумка (коричневая)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -209,7 +209,7 @@ Mods: {
 			}
 
 			BagGray: {
-				DisplayName: Сумка (Серая)
+				DisplayName: Сумка (серая)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -219,7 +219,7 @@ Mods: {
 			}
 
 			BagGreen: {
-				DisplayName: Сумка (Зеленая)
+				DisplayName: Сумка (зелёная)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -229,7 +229,7 @@ Mods: {
 			}
 
 			BagOrange: {
-				DisplayName: Сумка (Оранжевая)
+				DisplayName: Сумка (оранжевая)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -239,7 +239,7 @@ Mods: {
 			}
 
 			BagPink: {
-				DisplayName: Сумка (Розовая)
+				DisplayName: Сумка (розовая)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -249,7 +249,7 @@ Mods: {
 			}
 
 			BagPurple: {
-				DisplayName: Сумка (Фиолетовая)
+				DisplayName: Сумка (фиолетовая)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -269,7 +269,7 @@ Mods: {
 			}
 
 			BagWhite: {
-				DisplayName: Сумка (Белая)
+				DisplayName: Сумка (белая)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -279,7 +279,7 @@ Mods: {
 			}
 
 			BagYellow: {
-				DisplayName: Сумка (Желтая)
+				DisplayName: Сумка (жёлтая)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -289,7 +289,7 @@ Mods: {
 			}
 
 			BannerBag: {
-				DisplayName: Баннерная сумка
+				DisplayName: Сумка для знамён
 				Tooltip:
 					'''
 					Автоматически сохраняет баннеры.
@@ -304,13 +304,13 @@ Mods: {
 			}
 
 			BossBag: {
-				DisplayName: Босс Сумка
+				DisplayName: Сумка для добычи с боссов
 				Tooltip:
 					'''
-					Автоматически сохраняет сумки с боссами, трофеи, статуи боссов и косметические предметы с боссов.
+					Автоматически собирает мешки с сокровищами, трофеи, статуи боссов и декоративные предметы с боссов.
 					Содержимое сумки, находящееся в вашем инвентаре, доступно для крафта.
 					Щелкните правой кнопкой мыши, чтобы открыть сумку.
-					Использует контрольный список босса для добавления модифицированных элементов к разрешенным, если он включен.
+					Если включён Boss Checklist, в сумку также попадают предметы с боссов из других модов.
 					'''
 			}
 
@@ -326,7 +326,7 @@ Mods: {
 			}
 
 			CalamitousCauldron: {
-				DisplayName: Гибельный котел
+				DisplayName: Котёл бедствий
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы из Calamity.
@@ -339,7 +339,7 @@ Mods: {
 				DisplayName: Земляная пирамида
 				Tooltip:
 					'''
-					Автоматически сохраняет предметы из «Тайны теней».
+					Автоматически сохраняет предметы из Secrets of the Shadows.
 					Содержимое сумки, находящееся в вашем инвентаре, доступно для крафта.
 					Щелкните правой кнопкой мыши, чтобы открыть сумку.
 					'''
@@ -349,7 +349,7 @@ Mods: {
 				DisplayName: Сущность сбора
 				Tooltip:
 					'''
-					Автоматически сохраняет предметы из Stars выше.
+					Автоматически сохраняет предметы из The The Stars Above.
 					Содержимое сумки, находящееся в вашем инвентаре, доступно для крафта.
 					Щелкните правой кнопкой мыши, чтобы открыть сумку.
 					'''
@@ -384,7 +384,7 @@ Mods: {
 				DisplayName: Сувениры Фарго
 				Tooltip:
 					'''
-					Автоматически сохраняет предметы из Фаргоса.
+					Автоматически сохраняет предметы из модов Fargo.
 					Содержимое сумки, находящееся в вашем инвентаре, доступно для крафта.
 					Щелкните правой кнопкой мыши, чтобы открыть сумку.
 					'''
@@ -440,7 +440,7 @@ Mods: {
 				DisplayName: Тессеракт Локи
 				Tooltip:
 					'''
-					Автоматически сохраняет предметы из Тория.
+					Автоматически сохраняет предметы из Thorium Mod.
 					Содержимое сумки, находящееся в вашем инвентаре, доступно для крафта.
 					Щелкните правой кнопкой мыши, чтобы открыть сумку.
 					'''
@@ -459,7 +459,7 @@ Mods: {
 			}
 
 			PackBlack: {
-				DisplayName: Пакет (черный)
+				DisplayName: Рюкзак (чёрный)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -469,7 +469,7 @@ Mods: {
 			}
 
 			PackBlue: {
-				DisplayName: Пакет (синий)
+				DisplayName: Рюкзак (синий)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -479,7 +479,7 @@ Mods: {
 			}
 
 			PackBrown: {
-				DisplayName: Пакет (коричневый)
+				DisplayName: Рюкзак (коричневый)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -489,7 +489,7 @@ Mods: {
 			}
 
 			PackGray: {
-				DisplayName: Пакет (Серый)
+				DisplayName: Рюкзак (серый)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -499,7 +499,7 @@ Mods: {
 			}
 
 			PackGreen: {
-				DisplayName: Пакет (Зеленый)
+				DisplayName: Рюкзак (зелёный)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -509,7 +509,7 @@ Mods: {
 			}
 
 			PackOrange: {
-				DisplayName: Пакет (Оранжевый)
+				DisplayName: Рюкзак (оранжевый)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -519,7 +519,7 @@ Mods: {
 			}
 
 			PackPink: {
-				DisplayName: Пакет (Розовый)
+				DisplayName: Рюкзак (розовый)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -529,7 +529,7 @@ Mods: {
 			}
 
 			PackPurple: {
-				DisplayName: Пакет (фиолетовый)
+				DisplayName: Рюкзак (фиолетовый)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -539,7 +539,7 @@ Mods: {
 			}
 
 			PackRed: {
-				DisplayName: Пакет (красный)
+				DisplayName: Рюкзак (красный)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -549,7 +549,7 @@ Mods: {
 			}
 
 			PackWhite: {
-				DisplayName: Пакет (Белый)
+				DisplayName: Рюкзак (белый)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -559,7 +559,7 @@ Mods: {
 			}
 
 			PackYellow: {
-				DisplayName: Пакет (желтый)
+				DisplayName: Рюкзак (жёлтый)
 				Tooltip:
 					'''
 					Автоматически сохраняет предметы, уже находящиеся в сумке.
@@ -581,7 +581,7 @@ Mods: {
 			}
 
 			PortableStation: {
-				DisplayName: Портативная станция
+				DisplayName: Переносная станция
 				Tooltip:
 					'''
 					Автоматически сохраняет станции крафта и усиления.
@@ -658,7 +658,7 @@ Mods: {
 			}
 
 			WallEr: {
-				DisplayName: Валл-Эр
+				DisplayName: Wall-Er
 				Tooltip:
 					'''
 					Автоматически сохраняет стеновые материалы (стены, заборы, балки и т.д.)
@@ -669,36 +669,36 @@ Mods: {
 			}
 
 			OreBag: {
-				// DisplayName: Ore Bag
-				// Tooltip: ""
+				DisplayName: Сумка для руды
+				Tooltip: ""
 			}
 		}
 
 		Tiles: {
-			// BagBlack.MapEntry: Bag Black
-			// BagBlue.MapEntry: Bag Blue
-			// BagBrown.MapEntry: Bag Brown
-			// BagGray.MapEntry: Bag Gray
-			// BagGreen.MapEntry: Bag Green
-			// BagOrange.MapEntry: Bag Orange
-			// BagPink.MapEntry: Bag Pink
-			// BagPurple.MapEntry: Bag Purple
-			// BagRed.MapEntry: Bag Red
-			// BagWhite.MapEntry: Bag White
-			// BagYellow.MapEntry: Bag Yellow
-			// BannerBag.MapEntry: Banner Bag
-			// PackBlack.MapEntry: Pack Black
-			// PackBlue.MapEntry: Pack Blue
-			// PackBrown.MapEntry: Pack Brown
-			// PackGray.MapEntry: Pack Gray
-			// PackGreen.MapEntry: Pack Green
-			// PackOrange.MapEntry: Pack Orange
-			// PackPink.MapEntry: Pack Pink
-			// PackPurple.MapEntry: Pack Purple
-			// PackRed.MapEntry: Pack Red
-			// PackWhite.MapEntry: Pack White
-			// PackYellow.MapEntry: Pack Yellow
-			// PortableStation.MapEntry: Portable Station
+			BagBlack.MapEntry: Сумка (чёрная)
+			BagBlue.MapEntry: Сумка (синяя)
+			BagBrown.MapEntry: Сумка (коричневая)
+			BagGray.MapEntry: Сумка (серая)
+			BagGreen.MapEntry: Сумка (зелёная)
+			BagOrange.MapEntry: Сумка (оранжевая)
+			BagPink.MapEntry: Сумка (розовая)
+			BagPurple.MapEntry: Сумка (фиолетовая)
+			BagRed.MapEntry: Сумка (красная)
+			BagWhite.MapEntry: Сумка (белая)
+			BagYellow.MapEntry: Сумка (жёлтая)
+			BannerBag.MapEntry: Сумка для знамён
+			PackBlack.MapEntry: Рюкзак (чёрный)
+			PackBlue.MapEntry: Рюкзак (синий)
+			PackBrown.MapEntry: Рюкзак (коричневый)
+			PackGray.MapEntry: Рюкзак (серый)
+			PackGreen.MapEntry: Рюкзак (зелёный)
+			PackOrange.MapEntry: Рюкзак (оранжевый)
+			PackPink.MapEntry: Рюкзак (розовый)
+			PackPurple.MapEntry: Рюкзак (фиолетовый)
+			PackRed.MapEntry: Рюкзак (красный)
+			PackWhite.MapEntry: Рюкзак (белый)
+			PackYellow.MapEntry: Рюкзак (жёлтый)
+			PortableStation.MapEntry: Переносная станция
 		}
 	}
 }
