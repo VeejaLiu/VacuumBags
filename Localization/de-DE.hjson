@@ -1,6 +1,19 @@
 #
 Mods: {
 	VacuumBags: {
+		TrashSale: {
+			Price: Verkaufspreis des Stapels: {0}
+			Preview:
+				'''
+				Erwarteter Erlös: {1} ({0} Stapel)
+				Favoriten: {2} · Unverkäuflich: {3}
+				'''
+			Result: "{0} Stapel für {1} verkauft. Nicht verkaufte Stapel behalten: {2}."
+			Favorite: Favorit, wird behalten
+			Unsellable: Unverkäuflich, wird behalten
+			Zero: 0 Kupfer
+		}
+
 		Configs: {
 			BagsClientConfig: {
 				BagStorageOptions: Aufbewahrungsmöglichkeiten für Taschen
@@ -650,10 +663,8 @@ Mods: {
 					Wird zum automatischen Verkauf von Artikeln verwendet.
 					Wenn Sie sich in Ihrem Inventar befinden, steht der Inhalt der Tasche zum Herstellen zur Verfügung.
 					Klicken Sie mit der rechten Maustaste, um die Tasche zu öffnen.
-					Der Mülleimer verhält sich wie andere Beutel, allerdings mit ein paar Ausnahmen:
-					Es kann nur 1 Gegenstand jedes Typs aufbewahrt werden.
-					Wenn ein Artikel in den Mülleimer gelegt wird, obwohl sich bereits ein Artikel desselben Typs im Mülleimer befindet, wird der neue Artikel verkauft.
-					Mit der Schaltfläche „Papierkorb löschen“ werden alle Artikel im Papierkorb verkauft, die nicht zu den Favoriten gehören.
+					Verkauft doppelte Stapel automatisch und behält den ersten Stapel jeder Art.
+					Zeige auf Gegenstände oder die Verkaufsschaltfläche, um Preise zu sehen. Favoriten und unverkaufte Gegenstände bleiben erhalten.
 					'''
 			}
 

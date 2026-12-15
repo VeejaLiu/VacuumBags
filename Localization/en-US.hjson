@@ -1,6 +1,19 @@
 #
 Mods: {
 	VacuumBags: {
+		TrashSale: {
+			Price: Sell price (stack): {0}
+			Preview:
+				'''
+				Estimated proceeds: {1} ({0} stacks)
+				Favorited: {2} · Unsellable: {3}
+				'''
+			Result: Sold {0} stacks for {1}. Unsold stacks kept: {2}.
+			Favorite: Favorited — kept
+			Unsellable: Cannot sell — kept
+			Zero: 0 copper
+		}
+
 		Configs: {
 			BagsClientConfig: {
 				BagStorageOptions: Bag Storage Options
@@ -650,10 +663,8 @@ Mods: {
 					Used to automatically sell items.
 					When in your inventory, the contents of the bag are available for crafting.
 					Right click to open the bag.
-					The trash can acts like other bags but with a few exceptions:
-					It will only hold 1 item of each type.
-					If an item is added to the trash can when there is already one of the same type in the can, the new one will be sold.
-					The Clear Trash button will sell all items in the trash can that are not favorited.
+					Automatically sells duplicate stacks, keeping the first stack of each type.
+					Hover over an item or the sell button to preview prices. Favorites and failed sales stay in the trash can.
 					'''
 			}
 

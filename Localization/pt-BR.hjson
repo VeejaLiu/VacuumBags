@@ -1,6 +1,19 @@
 #
 Mods: {
 	VacuumBags: {
+		TrashSale: {
+			Price: Preço de venda da pilha: {0}
+			Preview:
+				'''
+				Receita estimada: {1} ({0} pilhas)
+				Favoritos: {2} · Não vendáveis: {3}
+				'''
+			Result: Pilhas vendidas: {0}. Receita: {1}. Pilhas não vendidas mantidas: {2}.
+			Favorite: Favorito, será mantido
+			Unsellable: Não pode ser vendido, será mantido
+			Zero: 0 cobre
+		}
+
 		Configs: {
 			BagsClientConfig: {
 				BagStorageOptions: Opções de armazenamento de sacolas
@@ -650,10 +663,8 @@ Mods: {
 					Usado para vender itens automaticamente.
 					Quando estiver em seu inventário, o conteúdo da sacola estará disponível para confecção.
 					Clique com o botão direito para abrir a bolsa.
-					A lata de lixo funciona como outras sacolas, mas com algumas exceções:
-					Ele conterá apenas 1 item de cada tipo.
-					Se um item for colocado na lixeira quando já houver um do mesmo tipo na lata, o novo será vendido.
-					O botão Limpar Lixeira venderá todos os itens da lixeira que não estão favoritos.
+					Vende automaticamente pilhas repetidas e mantém a primeira de cada tipo.
+					Passe o cursor sobre um item ou o botão de venda para ver o preço. Favoritos e itens não vendidos são mantidos.
 					'''
 			}
 

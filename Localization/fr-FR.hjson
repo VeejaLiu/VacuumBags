@@ -1,6 +1,19 @@
 #
 Mods: {
 	VacuumBags: {
+		TrashSale: {
+			Price: Prix de vente de la pile : {0}
+			Preview:
+				'''
+				Gain estimé : {1} ({0} piles)
+				Favoris : {2} · Invendables : {3}
+				'''
+			Result: Piles vendues : {0}. Gain : {1}. Piles invendues conservées : {2}.
+			Favorite: Favori conservé
+			Unsellable: Invendable, objet conservé
+			Zero: 0 cuivre
+		}
+
 		Configs: {
 			BagsClientConfig: {
 				BagStorageOptions: Options de stockage des sacs
@@ -650,10 +663,8 @@ Mods: {
 					Utilisé pour vendre automatiquement des articles.
 					Une fois dans votre inventaire, le contenu du sac est disponible pour la fabrication.
 					Faites un clic droit pour ouvrir le sac.
-					La poubelle agit comme les autres sacs mais à quelques exceptions près :
-					Il ne contiendra qu’un seul objet de chaque type.
-					Si un objet est ajouté à la poubelle alors qu’il y en a déjà un du même type dans la poubelle, le nouveau sera vendu.
-					Le bouton Effacer la corbeille vendra tous les éléments de la corbeille qui ne sont pas favoris.
+					Vend automatiquement les piles en double et conserve la première de chaque type.
+					Survolez un objet ou le bouton de vente pour voir le prix. Les favoris et les invendus sont conservés.
 					'''
 			}
 

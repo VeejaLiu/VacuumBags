@@ -1,6 +1,19 @@
 #
 Mods: {
 	VacuumBags: {
+		TrashSale: {
+			Price: Valor de venta del lote: {0}
+			Preview:
+				'''
+				Ingreso estimado: {1} ({0} lotes)
+				Favoritos: {2} · No vendibles: {3}
+				'''
+			Result: Lotes vendidos: {0}. Ingreso: {1}. Lotes sin vender conservados: {2}.
+			Favorite: Favorito, se conservará
+			Unsellable: No se puede vender, se conservará
+			Zero: 0 de cobre
+		}
+
 		Configs: {
 			BagsClientConfig: {
 				BagStorageOptions: Opciones de almacenamiento de bolsas
@@ -650,10 +663,8 @@ Mods: {
 					Se utiliza para vender artículos automáticamente.
 					Cuando esté en su inventario, el contenido de la bolsa estará disponible para su elaboración.
 					Haga clic derecho para abrir la bolsa.
-					El bote de basura actúa como otras bolsas pero con algunas excepciones:
-					Solo contendrá 1 artículo de cada tipo.
-					Si se agrega un artículo a la papelera cuando ya hay uno del mismo tipo en el bote, se venderá el nuevo.
-					El botón Limpiar papelera venderá todos los elementos de la papelera que no estén favoritos.
+					Vende automáticamente los lotes repetidos y conserva el primero de cada tipo.
+					Pasa el cursor sobre un objeto o el botón de venta para ver el precio. Se conservan los favoritos y los objetos que no se hayan vendido.
 					'''
 			}
 

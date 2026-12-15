@@ -1,6 +1,19 @@
 #
 Mods: {
 	VacuumBags: {
+		TrashSale: {
+			Price: Cena sprzedaży stosu: {0}
+			Preview:
+				'''
+				Szacowany przychód: {1} (liczba stosów: {0})
+				Ulubione: {2} · Niesprzedawalne: {3}
+				'''
+			Result: Sprzedane stosy: {0}. Przychód: {1}. Zachowane niesprzedane stosy: {2}.
+			Favorite: Ulubiony, zostanie zachowany
+			Unsellable: Nie można sprzedać, zostanie zachowany
+			Zero: 0 miedzi
+		}
+
 		Configs: {
 			BagsClientConfig: {
 				BagStorageOptions: Opcje przechowywania toreb
@@ -650,10 +663,8 @@ Mods: {
 					Służy do automatycznej sprzedaży przedmiotów.
 					Gdy znajdziesz się w ekwipunku, zawartość torby będzie dostępna do wytworzenia.
 					Kliknij prawym przyciskiem myszy, aby otworzyć torbę.
-					Kosz na śmieci działa jak inne torby, ale z kilkoma wyjątkami:
-					Pomieści tylko 1 przedmiot każdego typu.
-					Jeśli przedmiot zostanie dodany do kosza, gdy w puszce znajduje się już przedmiot tego samego typu, nowy zostanie sprzedany.
-					Przycisk Wyczyść kosz powoduje sprzedaż wszystkich elementów w koszu, które nie są dodane do ulubionych.
+					Automatycznie sprzedaje powtarzające się stosy i zachowuje pierwszy stos każdego rodzaju.
+					Najedź na przedmiot lub przycisk sprzedaży, aby zobaczyć cenę. Ulubione i niesprzedane przedmioty pozostają w koszu.
 					'''
 			}
 

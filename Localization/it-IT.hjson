@@ -1,6 +1,19 @@
 #
 Mods: {
 	VacuumBags: {
+		TrashSale: {
+			Price: Prezzo di vendita della pila: {0}
+			Preview:
+				'''
+				Ricavo stimato: {1} ({0} pile)
+				Preferiti: {2} · Non vendibili: {3}
+				'''
+			Result: Pile vendute: {0}. Ricavo: {1}. Pile invendute conservate: {2}.
+			Favorite: Preferito, sarà conservato
+			Unsellable: Non vendibile, sarà conservato
+			Zero: 0 rame
+		}
+
 		Configs: {
 			BagsClientConfig: {
 				BagStorageOptions: Opzioni di conservazione della borsa
@@ -650,10 +663,8 @@ Mods: {
 					Utilizzato per vendere automaticamente gli articoli.
 					Quando sei nel tuo inventario, il contenuto della borsa è disponibile per la lavorazione.
 					Fare clic con il tasto destro per aprire la borsa.
-					Il cestino si comporta come gli altri sacchetti ma con alcune eccezioni:
-					Conterrà solo 1 oggetto di ogni tipo.
-					Se un oggetto viene aggiunto al cestino quando nel cestino ce n'è già uno dello stesso tipo, quello nuovo verrà venduto.
-					Il pulsante Cancella cestino venderà tutti gli oggetti nel cestino che non sono preferiti.
+					Vende automaticamente le pile duplicate e conserva la prima di ogni tipo.
+					Passa il cursore su un oggetto o sul pulsante di vendita per vedere il prezzo. Gli oggetti preferiti e quelli invenduti vengono conservati.
 					'''
 			}
 
