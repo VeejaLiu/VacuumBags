@@ -2,9 +2,9 @@
 Mods: {
 	VacuumBags: {
 		RecipeGroups: {
-			AnyBossTrophy: "N’importe quel trophée de boss"
-			AnyBossBag: "N’importe quel sac de trésors de boss"
-			AnyBanner: "N’importe quelle bannière"
+			AnyBossTrophy: N’importe quel trophée de boss
+			AnyBossBag: N’importe quel sac de trésors de boss
+			AnyBanner: N’importe quelle bannière
 		}
 
 		TrashSale: {

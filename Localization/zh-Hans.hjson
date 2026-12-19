@@ -2,9 +2,9 @@
 Mods: {
 	VacuumBags: {
 		RecipeGroups: {
-			AnyBossTrophy: "任意 Boss 纪念章"
-			AnyBossBag: "任意 Boss 宝藏袋"
-			AnyBanner: "任意旗帜"
+			AnyBossTrophy: 任意 Boss 纪念章
+			AnyBossBag: 任意 Boss 宝藏袋
+			AnyBanner: 任意旗帜
 		}
 
 		TrashSale: {

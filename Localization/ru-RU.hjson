@@ -2,9 +2,9 @@
 Mods: {
 	VacuumBags: {
 		RecipeGroups: {
-			AnyBossTrophy: "Любой трофей босса"
-			AnyBossBag: "Любой мешок с сокровищами босса"
-			AnyBanner: "Любое знамя"
+			AnyBossTrophy: Любой трофей босса
+			AnyBossBag: Любой мешок с сокровищами босса
+			AnyBanner: Любое знамя
 		}
 
 		TrashSale: {

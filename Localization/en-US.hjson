@@ -2,9 +2,9 @@
 Mods: {
 	VacuumBags: {
 		RecipeGroups: {
-			AnyBossTrophy: "Any Boss Trophy"
-			AnyBossBag: "Any Boss Treasure Bag"
-			AnyBanner: "Any Banner"
+			AnyBossTrophy: Any Boss Trophy
+			AnyBossBag: Any Boss Treasure Bag
+			AnyBanner: Any Banner
 		}
 
 		TrashSale: {

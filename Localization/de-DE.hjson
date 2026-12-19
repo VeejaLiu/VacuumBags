@@ -2,9 +2,9 @@
 Mods: {
 	VacuumBags: {
 		RecipeGroups: {
-			AnyBossTrophy: "Beliebige Bosstrophäe"
-			AnyBossBag: "Beliebiger Boss-Schatzbeutel"
-			AnyBanner: "Beliebiges Banner"
+			AnyBossTrophy: Beliebige Bosstrophäe
+			AnyBossBag: Beliebiger Boss-Schatzbeutel
+			AnyBanner: Beliebiges Banner
 		}
 
 		TrashSale: {
