@@ -71,7 +71,9 @@ namespace VacuumBags.Items
 			if (ActiveBannersFromTileNearbyEffects.Any())
 				return;
 
-			if (StorageManager.HasRequiredItemToUseStorageFromBagTypeSlow(player, ModContent.ItemType<BannerBag>()))
+			// Check the actual inventory on each scene scan, even after a cached miss this tick.
+			int type = ModContent.ItemType<BannerBag>();
+			if (player.HasItem(type) || StorageManager.HasRequiredItemToUseStorageFromBagType(player, type, out _, out _, out _))
 				ApplyFirstXBanners(ref sceneMetrics, player, VacuumBags.serverConfig.BannerBagNumberOfBannersInInventory);
 		}
 		public static IEnumerable<Item> GetBanners(Player player, int firstXBanners) {
@@ -83,7 +85,7 @@ namespace VacuumBags.Items
 
 					return !Main.SceneMetrics.NPCBannerBuff[banner] || ActiveBannersFromTileNearbyEffects.Contains(banner);
 				},
-				player, firstXBanners);
+				player, firstXBanners, selectItems: false);
 		}
 		public static void ApplyFirstXBanners(ref SceneMetrics sceneMetrics, Player player, int firstXBanners, bool fromTileNearbyEffects = false) {
 			if (firstXBanners == 0)
@@ -101,6 +103,8 @@ namespace VacuumBags.Items
 		private static void UpdateAllSelectedFromBag() {
 			Item[] items = StorageManager.GetItems(Instance.BagStorageID);
 			BagUI bagUI = StorageManager.BagUIs[Instance.BagStorageID];
+			// Always derive highlights from the latest scan, even after switching bags.
+			bagUI.MySelectedItemSlots.Clear();
 			for (int i = 0; i < items.Length; i++) {
 				Item item = items[i];
 				if (item.NullOrAir())
