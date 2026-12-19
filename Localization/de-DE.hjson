@@ -1,6 +1,25 @@
 #
 Mods: {
 	VacuumBags: {
+		RecipeGroups: {
+			AnyBossTrophy: "Beliebige Bosstrophäe"
+			AnyBossBag: "Beliebiger Boss-Schatzbeutel"
+			AnyBanner: "Beliebiges Banner"
+		}
+
+		TrashSale: {
+			Price: Verkaufspreis des Stapels: {0}
+			Preview:
+				'''
+				Erwarteter Erlös: {1} ({0} Stapel)
+				Favoriten: {2} · Unverkäuflich: {3}
+				'''
+			Result: "{0} Stapel für {1} verkauft. Nicht verkaufte Stapel behalten: {2}."
+			Favorite: Favorit, wird behalten
+			Unsellable: Unverkäuflich, wird behalten
+			Zero: 0 Kupfer
+		}
+
 		Configs: {
 			BagsClientConfig: {
 				BagStorageOptions: Aufbewahrungsmöglichkeiten für Taschen
@@ -179,7 +198,7 @@ Mods: {
 			}
 
 			BagBlack: {
-				DisplayName: Tasche (Schwarz)
+				DisplayName: Tasche (schwarz)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -189,7 +208,7 @@ Mods: {
 			}
 
 			BagBlue: {
-				DisplayName: Tasche (Blau)
+				DisplayName: Tasche (blau)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -199,7 +218,7 @@ Mods: {
 			}
 
 			BagBrown: {
-				DisplayName: Tasche (Braun)
+				DisplayName: Tasche (braun)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -209,7 +228,7 @@ Mods: {
 			}
 
 			BagGray: {
-				DisplayName: Tasche (Grau)
+				DisplayName: Tasche (grau)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -219,7 +238,7 @@ Mods: {
 			}
 
 			BagGreen: {
-				DisplayName: Tasche (Grün)
+				DisplayName: Tasche (grün)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -229,7 +248,7 @@ Mods: {
 			}
 
 			BagOrange: {
-				DisplayName: Tasche (Orange)
+				DisplayName: Tasche (orange)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -239,7 +258,7 @@ Mods: {
 			}
 
 			BagPink: {
-				DisplayName: Tasche (Rosa)
+				DisplayName: Tasche (rosa)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -249,7 +268,7 @@ Mods: {
 			}
 
 			BagPurple: {
-				DisplayName: Tasche (Lila)
+				DisplayName: Tasche (lila)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -259,7 +278,7 @@ Mods: {
 			}
 
 			BagRed: {
-				DisplayName: Tasche (Rot)
+				DisplayName: Tasche (rot)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -269,7 +288,7 @@ Mods: {
 			}
 
 			BagWhite: {
-				DisplayName: Tasche (Weiß)
+				DisplayName: Tasche (weiß)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -279,7 +298,7 @@ Mods: {
 			}
 
 			BagYellow: {
-				DisplayName: Tasche (Gelb)
+				DisplayName: Tasche (gelb)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -295,7 +314,7 @@ Mods: {
 					Speichert Banner automatisch.
 					Wenn Sie sich in Ihrem Inventar befinden, steht der Inhalt der Tasche zum Herstellen zur Verfügung.
 					Klicken Sie mit der rechten Maustaste, um die Tasche zu öffnen.
-					Die Tasche bietet standardmäßig bis zu 3 Bannereffekte, wenn sie sich in Ihrem Inventar befindet.
+					Im Inventar gewährt die Tasche standardmäßig alle enthaltenen Bannereffekte.
 					Wenn es platziert wird, bietet es standardmäßig alle Ihre Bannereffekte, jedoch im normalen Bannerbereich. Jede Bannertasche teilt ihr Inventar.
 					Wenn du Banner-Buffs auswählst, die du erhalten möchtest, werden Banner ignoriert, wenn du sie bereits in der Nähe hast.
 					Der Hintergrund der Banner ist gelb, wenn durch die Bannertasche ein Buff gewährt wird.
@@ -304,13 +323,13 @@ Mods: {
 			}
 
 			BossBag: {
-				DisplayName: Boss-Tasche
+				DisplayName: Tasche für Bossbeute
 				Tooltip:
 					'''
 					Speichert automatisch Boss-Taschen, Trophäen, Boss-Statuen und kosmetische Boss-Drops.
 					Wenn Sie sich in Ihrem Inventar befinden, steht der Inhalt der Tasche zum Herstellen zur Verfügung.
 					Klicken Sie mit der rechten Maustaste, um die Tasche zu öffnen.
-					Verwendet die Boss-Checkliste, um modifizierte Elemente zu den zulässigen Elementen hinzuzufügen, sofern diese aktiviert ist.
+					Mit aktiviertem Boss Checklist werden auch passende Gegenstände aus anderen Mods erkannt.
 					'''
 			}
 
@@ -326,7 +345,7 @@ Mods: {
 			}
 
 			CalamitousCauldron: {
-				DisplayName: Unglücklicher Kessel
+				DisplayName: Kessel des Unheils
 				Tooltip:
 					'''
 					Speichert automatisch Gegenstände aus Calamity.
@@ -349,7 +368,7 @@ Mods: {
 				DisplayName: Essenz des Sammelns
 				Tooltip:
 					'''
-					Speichert automatisch Artikel von Stars Above.
+					Speichert automatisch Artikel von The Stars Above.
 					Wenn Sie sich in Ihrem Inventar befinden, steht der Inhalt der Tasche zum Herstellen zur Verfügung.
 					Klicken Sie mit der rechten Maustaste, um die Tasche zu öffnen.
 					'''
@@ -459,7 +478,7 @@ Mods: {
 			}
 
 			PackBlack: {
-				DisplayName: Packung (Schwarz)
+				DisplayName: Rucksack (schwarz)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -469,7 +488,7 @@ Mods: {
 			}
 
 			PackBlue: {
-				DisplayName: Packung (Blau)
+				DisplayName: Rucksack (blau)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -479,7 +498,7 @@ Mods: {
 			}
 
 			PackBrown: {
-				DisplayName: Packung (Braun)
+				DisplayName: Rucksack (braun)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -489,7 +508,7 @@ Mods: {
 			}
 
 			PackGray: {
-				DisplayName: Packung (Grau)
+				DisplayName: Rucksack (grau)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -499,7 +518,7 @@ Mods: {
 			}
 
 			PackGreen: {
-				DisplayName: Packung (Grün)
+				DisplayName: Rucksack (grün)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -509,7 +528,7 @@ Mods: {
 			}
 
 			PackOrange: {
-				DisplayName: Packung (Orange)
+				DisplayName: Rucksack (orange)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -519,7 +538,7 @@ Mods: {
 			}
 
 			PackPink: {
-				DisplayName: Packung (Rosa)
+				DisplayName: Rucksack (rosa)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -529,7 +548,7 @@ Mods: {
 			}
 
 			PackPurple: {
-				DisplayName: Packung (Lila)
+				DisplayName: Rucksack (lila)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -539,7 +558,7 @@ Mods: {
 			}
 
 			PackRed: {
-				DisplayName: Packung (Rot)
+				DisplayName: Rucksack (rot)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -549,7 +568,7 @@ Mods: {
 			}
 
 			PackWhite: {
-				DisplayName: Packung (Weiß)
+				DisplayName: Rucksack (weiß)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -559,7 +578,7 @@ Mods: {
 			}
 
 			PackYellow: {
-				DisplayName: Packung (Gelb)
+				DisplayName: Rucksack (gelb)
 				Tooltip:
 					'''
 					Verstaut bereits in der Tasche enthaltene Gegenstände automatisch.
@@ -587,13 +606,13 @@ Mods: {
 					Speichert automatisch Handwerksstationen und Buff-Stationen.
 					Wenn Sie sich in Ihrem Inventar befinden, stehen die Inhalte der Station zum Herstellen zur Verfügung.
 					Klicken Sie mit der rechten Maustaste, um die Station zu öffnen.
-					Wenn Sie sich in Ihrem Inventar befinden, bietet die tragbare Station standardmäßig bis zu 1 Station zum Basteln.
+					Im Inventar ermöglicht die tragbare Station standardmäßig die Nutzung aller enthaltenen Herstellungsstationen.
 					Wenn es platziert wird, stellt es standardmäßig alle Ihre Stationen zum Basteln zur Verfügung, jedoch im normalen Kachelbereich. Jede tragbare Station teilt ihr Inventar.
 					Der Hintergrund von Stationen ist gelb, wenn sie von der tragbaren Station zum Herstellen bereitgestellt werden.
 					Der Hintergrund ist lila, wenn dieser Stationstyp bereits in der Nähe ist. Stationen in Ihrer Nähe werden bei der Auswahl jedoch nicht automatisch übersprungen
 					Stationen von der tragbaren Station aus, denn mehr ist beim Basteln von Rezepten nicht unbedingt besser.
 
-					Wenn Sie sich in Ihrem Inventar befinden, stellt Ihnen die tragbare Station standardmäßig bis zu 1 Buff-Station-Buffs zur Verfügung.
+					Im Inventar gewährt sie standardmäßig alle enthaltenen passiven Verstärkungen. Kerzen wirken nur, wenn sie als Favoriten markiert sind.
 					Wenn es platziert wird, stellt es standardmäßig alle Ihre passiven Buff-Station-Buffs bereit, jedoch im normalen Buff-Bereich.
 					Gegenstände, die ihren Buff verleihen, sind hellgrün. Buffs, die du bereits von benachbarten Kacheln hast, werden übersprungen und haben einen violetten Hintergrund.
 
@@ -650,10 +669,8 @@ Mods: {
 					Wird zum automatischen Verkauf von Artikeln verwendet.
 					Wenn Sie sich in Ihrem Inventar befinden, steht der Inhalt der Tasche zum Herstellen zur Verfügung.
 					Klicken Sie mit der rechten Maustaste, um die Tasche zu öffnen.
-					Der Mülleimer verhält sich wie andere Beutel, allerdings mit ein paar Ausnahmen:
-					Es kann nur 1 Gegenstand jedes Typs aufbewahrt werden.
-					Wenn ein Artikel in den Mülleimer gelegt wird, obwohl sich bereits ein Artikel desselben Typs im Mülleimer befindet, wird der neue Artikel verkauft.
-					Mit der Schaltfläche „Papierkorb löschen“ werden alle Artikel im Papierkorb verkauft, die nicht zu den Favoriten gehören.
+					Verkauft doppelte Stapel automatisch und behält den ersten Stapel jeder Art.
+					Zeige auf Gegenstände oder die Verkaufsschaltfläche, um Preise zu sehen. Favoriten und unverkaufte Gegenstände bleiben erhalten.
 					'''
 			}
 
@@ -669,36 +686,36 @@ Mods: {
 			}
 
 			OreBag: {
-				// DisplayName: Ore Bag
-				// Tooltip: ""
+				DisplayName: Erztasche
+				Tooltip: ""
 			}
 		}
 
 		Tiles: {
-			// BagBlack.MapEntry: Bag Black
-			// BagBlue.MapEntry: Bag Blue
-			// BagBrown.MapEntry: Bag Brown
-			// BagGray.MapEntry: Bag Gray
-			// BagGreen.MapEntry: Bag Green
-			// BagOrange.MapEntry: Bag Orange
-			// BagPink.MapEntry: Bag Pink
-			// BagPurple.MapEntry: Bag Purple
-			// BagRed.MapEntry: Bag Red
-			// BagWhite.MapEntry: Bag White
-			// BagYellow.MapEntry: Bag Yellow
-			// BannerBag.MapEntry: Banner Bag
-			// PackBlack.MapEntry: Pack Black
-			// PackBlue.MapEntry: Pack Blue
-			// PackBrown.MapEntry: Pack Brown
-			// PackGray.MapEntry: Pack Gray
-			// PackGreen.MapEntry: Pack Green
-			// PackOrange.MapEntry: Pack Orange
-			// PackPink.MapEntry: Pack Pink
-			// PackPurple.MapEntry: Pack Purple
-			// PackRed.MapEntry: Pack Red
-			// PackWhite.MapEntry: Pack White
-			// PackYellow.MapEntry: Pack Yellow
-			// PortableStation.MapEntry: Portable Station
+			BagBlack.MapEntry: Tasche (schwarz)
+			BagBlue.MapEntry: Tasche (blau)
+			BagBrown.MapEntry: Tasche (braun)
+			BagGray.MapEntry: Tasche (grau)
+			BagGreen.MapEntry: Tasche (grün)
+			BagOrange.MapEntry: Tasche (orange)
+			BagPink.MapEntry: Tasche (rosa)
+			BagPurple.MapEntry: Tasche (lila)
+			BagRed.MapEntry: Tasche (rot)
+			BagWhite.MapEntry: Tasche (weiß)
+			BagYellow.MapEntry: Tasche (gelb)
+			BannerBag.MapEntry: Bannertasche
+			PackBlack.MapEntry: Rucksack (schwarz)
+			PackBlue.MapEntry: Rucksack (blau)
+			PackBrown.MapEntry: Rucksack (braun)
+			PackGray.MapEntry: Rucksack (grau)
+			PackGreen.MapEntry: Rucksack (grün)
+			PackOrange.MapEntry: Rucksack (orange)
+			PackPink.MapEntry: Rucksack (rosa)
+			PackPurple.MapEntry: Rucksack (lila)
+			PackRed.MapEntry: Rucksack (rot)
+			PackWhite.MapEntry: Rucksack (weiß)
+			PackYellow.MapEntry: Rucksack (gelb)
+			PortableStation.MapEntry: Tragbare Werkstation
 		}
 	}
 }

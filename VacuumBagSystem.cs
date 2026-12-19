@@ -10,6 +10,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Terraria;
 using Terraria.ID;
+using Terraria.Localization;
 using Terraria.ModLoader;
 using VacuumBags.Items;
 using static Terraria.ID.ContentSamples.CreativeHelper;
@@ -22,6 +23,8 @@ namespace VacuumBags
 		public const string AnyBossBag = "AnyBossBag";
 		public const string AnyBanner = "AnyBanner";
 		public override void AddRecipeGroups() {
+			static string GroupName(string key) => Language.GetTextValue($"Mods.VacuumBags.RecipeGroups.{key}");
+
 			int[] bossTropies = ContentSamples.ItemsByType.Select(p => p.Value).Where(i => i.IsBossTrophy()).Select(i => i.type).ToArray();
 			int indexOfKingSlimeTrophy = Array.IndexOf(bossTropies, ItemID.KingSlimeTrophy);
 			if (indexOfKingSlimeTrophy != -1) {
@@ -29,7 +32,7 @@ namespace VacuumBags
 				bossTropies[0] = ItemID.KingSlimeTrophy;
 			}
 
-			RecipeGroup trophies = new(() => AnyBossTrophy.AddSpaces(), bossTropies);
+			RecipeGroup trophies = new(() => GroupName(AnyBossTrophy), bossTropies);
 			RecipeGroup.RegisterGroup($"{typeof(VacuumBags).Name}:{AnyBossTrophy}", trophies);
 
 			int[] bossBagItemTypes = BossBagsData.BossBags.ToArray();
@@ -39,7 +42,7 @@ namespace VacuumBags
 				bossBagItemTypes[0] = ItemID.KingSlimeBossBag;
 			}
 
-			RecipeGroup bossBags = new(() => AnyBossBag.AddSpaces(), bossBagItemTypes);
+			RecipeGroup bossBags = new(() => GroupName(AnyBossBag), bossBagItemTypes);
 			RecipeGroup.RegisterGroup($"{typeof(VacuumBags).Name}:{AnyBossBag}", bossBags);
 
 			int[] bannerItemTypes = ItemSets.AllBanners.ToArray();
@@ -49,7 +52,7 @@ namespace VacuumBags
 				bannerItemTypes[0] = ItemID.GreenSlimeBanner;
 			}
 
-			RecipeGroup banners = new(() => AnyBanner.AddSpaces(), bannerItemTypes);
+			RecipeGroup banners = new(() => GroupName(AnyBanner), bannerItemTypes);
 			RecipeGroup.RegisterGroup($"{typeof(VacuumBags).Name}:{AnyBanner}", banners);
 		}
 		public override void PreSaveAndQuit() {

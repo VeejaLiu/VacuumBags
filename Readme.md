@@ -17,7 +17,7 @@ Vacuum Bags (100 inventory slots, adjustable in androLib Client Config)  (Design
 	Portable Station - Crafting Stations and Buff Stations		(Art by @KingJoshington)
 	Potion Flask - Potions/Food		(Art by anodomani)
 	Slayer Sack - Monster Drops, lighting items like torches and glowsticks, and rope items		(Art by anodomani, modified by @KingJoshington)
-	Trash Can - Auto-Sells items		(Art from Vanilla Sprite)
+	Trash Can - Keeps the first stack of each type and automatically sells duplicate stacks. Hover over an item or the sell button to preview prices. Favorites and failed sales are kept.		(Art from Vanilla Sprite)
 	Wall-Er - Walls		(Art and design by @KingJoshington)
 
 	These bags automatically pick up items if vacuum is toggled on if the item is allowed in the bag.

@@ -31,7 +31,7 @@ namespace VacuumBags.Common.Configs
 		[JsonIgnore]
 		public const string BagEffectOptionsKey = "BagEffectOptions";
 		[JsonIgnore]
-		public const int BannerBagNumberOfBannersInInventoryDefault = 3;
+		public const int BannerBagNumberOfBannersInInventoryDefault = IBagModItem.FirstXItemsChooseAllItems;
 		[Header($"$Mods.{VacuumBags.ModName}.{L_ID_Tags.Configs}.{ServerConfigName}.{BagEffectOptionsKey}")]
 
 		[DefaultValue(BannerBagNumberOfBannersInInventoryDefault)]
@@ -43,7 +43,7 @@ namespace VacuumBags.Common.Configs
 		public int BannerBagNumberOfBannersWhenPlaced;
 
 		[JsonIgnore]
-		public const int PortableStationNumberOfCraftingStationsInInventoryDefault = 1;
+		public const int PortableStationNumberOfCraftingStationsInInventoryDefault = IBagModItem.FirstXItemsChooseAllItems;
 		[DefaultValue(PortableStationNumberOfCraftingStationsInInventoryDefault)]
 		[Range(IBagModItem.FirstXItemsChooseAllItems, StorageSizePair.MaxStorageSize)]
 		public int PortableStationNumberOfStationsInInventory;
@@ -53,7 +53,7 @@ namespace VacuumBags.Common.Configs
 		public int PortableStationNumberOfStationsWhenPlaced;
 
 		[JsonIgnore]
-		public const int PortableStationNumberOfPassiveBuffStationsInInventoryDefault = 1;
+		public const int PortableStationNumberOfPassiveBuffStationsInInventoryDefault = IBagModItem.FirstXItemsChooseAllItems;
 		[DefaultValue(PortableStationNumberOfPassiveBuffStationsInInventoryDefault)]
 		[Range(IBagModItem.FirstXItemsChooseAllItems, StorageSizePair.MaxStorageSize)]
 		public int PortableStationNumberOfPassiveBuffStationsInInventory;

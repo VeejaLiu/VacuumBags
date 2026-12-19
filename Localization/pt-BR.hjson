@@ -1,6 +1,25 @@
 #
 Mods: {
 	VacuumBags: {
+		RecipeGroups: {
+			AnyBossTrophy: "Qualquer troféu de chefe"
+			AnyBossBag: "Qualquer saco de tesouro de chefe"
+			AnyBanner: "Qualquer estandarte"
+		}
+
+		TrashSale: {
+			Price: Preço de venda da pilha: {0}
+			Preview:
+				'''
+				Receita estimada: {1} ({0} pilhas)
+				Favoritos: {2} · Não vendáveis: {3}
+				'''
+			Result: Pilhas vendidas: {0}. Receita: {1}. Pilhas não vendidas mantidas: {2}.
+			Favorite: Favorito, será mantido
+			Unsellable: Não pode ser vendido, será mantido
+			Zero: 0 cobre
+		}
+
 		Configs: {
 			BagsClientConfig: {
 				BagStorageOptions: Opções de armazenamento de sacolas
@@ -179,7 +198,7 @@ Mods: {
 			}
 
 			BagBlack: {
-				DisplayName: Bolsa (Preta)
+				DisplayName: Bolsa (preta)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -189,7 +208,7 @@ Mods: {
 			}
 
 			BagBlue: {
-				DisplayName: Bolsa (Azul)
+				DisplayName: Bolsa (azul)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -199,7 +218,7 @@ Mods: {
 			}
 
 			BagBrown: {
-				DisplayName: Bolsa (Marrom)
+				DisplayName: Bolsa (marrom)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -209,7 +228,7 @@ Mods: {
 			}
 
 			BagGray: {
-				DisplayName: Bolsa (Cinza)
+				DisplayName: Bolsa (cinza)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -219,7 +238,7 @@ Mods: {
 			}
 
 			BagGreen: {
-				DisplayName: Bolsa (Verde)
+				DisplayName: Bolsa (verde)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -229,7 +248,7 @@ Mods: {
 			}
 
 			BagOrange: {
-				DisplayName: Bolsa (Laranja)
+				DisplayName: Bolsa (laranja)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -239,7 +258,7 @@ Mods: {
 			}
 
 			BagPink: {
-				DisplayName: Bolsa (Rosa)
+				DisplayName: Bolsa (rosa)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -259,7 +278,7 @@ Mods: {
 			}
 
 			BagRed: {
-				DisplayName: Bolsa (Vermelho)
+				DisplayName: Bolsa (vermelha)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -269,7 +288,7 @@ Mods: {
 			}
 
 			BagWhite: {
-				DisplayName: Bolsa (Branca)
+				DisplayName: Bolsa (branca)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -279,7 +298,7 @@ Mods: {
 			}
 
 			BagYellow: {
-				DisplayName: Bolsa (Amarela)
+				DisplayName: Bolsa (amarela)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -295,7 +314,7 @@ Mods: {
 					Armazena banners automaticamente.
 					Quando estiver em seu inventário, o conteúdo da sacola estará disponível para confecção.
 					Clique com o botão direito para abrir a bolsa.
-					A bolsa fornece até 3 efeitos de banner por padrão quando está em seu inventário.
+					Por padrão, carregar a bolsa no inventário concede os efeitos de todos os estandartes guardados.
 					Quando colocado, ele fornece todos os efeitos do seu banner por padrão, mas no intervalo normal do banner. Cada sacola de banner compartilha seu inventário.
 					Ao selecionar buffs de banner para lhe dar, os banners serão ignorados se você já os tiver por perto.
 					O fundo dos banners fica amarelo quando o buff está sendo concedido pela sacola do banner.
@@ -304,13 +323,13 @@ Mods: {
 			}
 
 			BossBag: {
-				DisplayName: Bolsa Chefe
+				DisplayName: Bolsa de espólios de chefes
 				Tooltip:
 					'''
 					Armazena automaticamente bolsas de chefe, troféus, estátuas de chefe e itens cosméticos de chefe.
 					Quando estiver em seu inventário, o conteúdo da sacola estará disponível para confecção.
 					Clique com o botão direito para abrir a bolsa.
-					Usa a lista de verificação do chefe para adicionar itens modificados aos itens permitidos, se estiver ativado.
+					Com o Boss Checklist ativado, a bolsa também aceita itens de chefes de outros mods.
 					'''
 			}
 
@@ -326,7 +345,7 @@ Mods: {
 			}
 
 			CalamitousCauldron: {
-				DisplayName: Caldeirão Calamitoso
+				DisplayName: Caldeirão calamitoso
 				Tooltip:
 					'''
 					Armazena automaticamente itens do Calamity.
@@ -349,7 +368,7 @@ Mods: {
 				DisplayName: Essência da Reunião
 				Tooltip:
 					'''
-					Armazena automaticamente itens de Stars Above.
+					Armazena automaticamente itens de The Stars Above.
 					Quando estiver em seu inventário, o conteúdo da sacola estará disponível para confecção.
 					Clique com o botão direito para abrir a bolsa.
 					'''
@@ -459,7 +478,7 @@ Mods: {
 			}
 
 			PackBlack: {
-				DisplayName: Pacote (preto)
+				DisplayName: Mochila (preta)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -469,7 +488,7 @@ Mods: {
 			}
 
 			PackBlue: {
-				DisplayName: Pacote (Azul)
+				DisplayName: Mochila (azul)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -479,7 +498,7 @@ Mods: {
 			}
 
 			PackBrown: {
-				DisplayName: Pacote (Marrom)
+				DisplayName: Mochila (marrom)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -489,7 +508,7 @@ Mods: {
 			}
 
 			PackGray: {
-				DisplayName: Pacote (cinza)
+				DisplayName: Mochila (cinza)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -499,7 +518,7 @@ Mods: {
 			}
 
 			PackGreen: {
-				DisplayName: Pacote (Verde)
+				DisplayName: Mochila (verde)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -509,7 +528,7 @@ Mods: {
 			}
 
 			PackOrange: {
-				DisplayName: Pacote (Laranja)
+				DisplayName: Mochila (laranja)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -519,7 +538,7 @@ Mods: {
 			}
 
 			PackPink: {
-				DisplayName: Pacote (Rosa)
+				DisplayName: Mochila (rosa)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -529,7 +548,7 @@ Mods: {
 			}
 
 			PackPurple: {
-				DisplayName: Pacote (roxo)
+				DisplayName: Mochila (roxa)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -539,7 +558,7 @@ Mods: {
 			}
 
 			PackRed: {
-				DisplayName: Pacote (Vermelho)
+				DisplayName: Mochila (vermelha)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -549,7 +568,7 @@ Mods: {
 			}
 
 			PackWhite: {
-				DisplayName: Pacote (Branco)
+				DisplayName: Mochila (branca)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -559,7 +578,7 @@ Mods: {
 			}
 
 			PackYellow: {
-				DisplayName: Pacote (Amarelo)
+				DisplayName: Mochila (amarela)
 				Tooltip:
 					'''
 					Armazena automaticamente itens já contidos na sacola.
@@ -587,13 +606,13 @@ Mods: {
 					Armazena automaticamente estações de artesanato e estações de buff.
 					Quando estiver em seu inventário, o conteúdo da estação estará disponível para elaboração.
 					Clique com o botão direito para abrir a estação.
-					Quando estiver em seu inventário, a Estação Portátil fornece até 1 estação para fabricação por padrão.
+					Por padrão, carregar a Estação Portátil no inventário permite usar todas as estações de criação guardadas.
 					Quando colocado, ele fornece todas as suas estações para elaboração por padrão, mas no intervalo normal de peças. Cada Estação Portátil compartilha seu inventário.
 					O fundo das estações fica amarelo quando elas estão sendo fornecidas para fabricação pela Estação Portátil.
 					O fundo é roxo se já existir esse tipo de estação por perto, no entanto, ele não irá pular automaticamente as estações perto de você ao selecionar
 					estações da Estação Portátil porque mais não é necessariamente melhor na elaboração de receitas.
 
-					Quando em seu inventário, a estação portátil fornece até 1 estação de buffs para você por padrão.
+					Por padrão, carregá-la concede todos os efeitos passivos armazenados. As velas só funcionam se marcadas como favoritas.
 					Quando colocado, ele fornece todos os buffs passivos da estação de buff por padrão, mas na faixa normal de buffs.
 					Os itens que fornecem seu buff ficarão verdes brilhantes. Os buffs que você já possui em blocos próximos serão ignorados e terão um fundo roxo.
 
@@ -650,10 +669,8 @@ Mods: {
 					Usado para vender itens automaticamente.
 					Quando estiver em seu inventário, o conteúdo da sacola estará disponível para confecção.
 					Clique com o botão direito para abrir a bolsa.
-					A lata de lixo funciona como outras sacolas, mas com algumas exceções:
-					Ele conterá apenas 1 item de cada tipo.
-					Se um item for colocado na lixeira quando já houver um do mesmo tipo na lata, o novo será vendido.
-					O botão Limpar Lixeira venderá todos os itens da lixeira que não estão favoritos.
+					Vende automaticamente pilhas repetidas e mantém a primeira de cada tipo.
+					Passe o cursor sobre um item ou o botão de venda para ver o preço. Favoritos e itens não vendidos são mantidos.
 					'''
 			}
 
@@ -669,36 +686,36 @@ Mods: {
 			}
 
 			OreBag: {
-				// DisplayName: Ore Bag
-				// Tooltip: ""
+				DisplayName: Bolsa de minérios
+				Tooltip: ""
 			}
 		}
 
 		Tiles: {
-			// BagBlack.MapEntry: Bag Black
-			// BagBlue.MapEntry: Bag Blue
-			// BagBrown.MapEntry: Bag Brown
-			// BagGray.MapEntry: Bag Gray
-			// BagGreen.MapEntry: Bag Green
-			// BagOrange.MapEntry: Bag Orange
-			// BagPink.MapEntry: Bag Pink
-			// BagPurple.MapEntry: Bag Purple
-			// BagRed.MapEntry: Bag Red
-			// BagWhite.MapEntry: Bag White
-			// BagYellow.MapEntry: Bag Yellow
-			// BannerBag.MapEntry: Banner Bag
-			// PackBlack.MapEntry: Pack Black
-			// PackBlue.MapEntry: Pack Blue
-			// PackBrown.MapEntry: Pack Brown
-			// PackGray.MapEntry: Pack Gray
-			// PackGreen.MapEntry: Pack Green
-			// PackOrange.MapEntry: Pack Orange
-			// PackPink.MapEntry: Pack Pink
-			// PackPurple.MapEntry: Pack Purple
-			// PackRed.MapEntry: Pack Red
-			// PackWhite.MapEntry: Pack White
-			// PackYellow.MapEntry: Pack Yellow
-			// PortableStation.MapEntry: Portable Station
+			BagBlack.MapEntry: Bolsa (preta)
+			BagBlue.MapEntry: Bolsa (azul)
+			BagBrown.MapEntry: Bolsa (marrom)
+			BagGray.MapEntry: Bolsa (cinza)
+			BagGreen.MapEntry: Bolsa (verde)
+			BagOrange.MapEntry: Bolsa (laranja)
+			BagPink.MapEntry: Bolsa (rosa)
+			BagPurple.MapEntry: Bolsa (roxa)
+			BagRed.MapEntry: Bolsa (vermelha)
+			BagWhite.MapEntry: Bolsa (branca)
+			BagYellow.MapEntry: Bolsa (amarela)
+			BannerBag.MapEntry: Bolsa de estandartes
+			PackBlack.MapEntry: Mochila (preta)
+			PackBlue.MapEntry: Mochila (azul)
+			PackBrown.MapEntry: Mochila (marrom)
+			PackGray.MapEntry: Mochila (cinza)
+			PackGreen.MapEntry: Mochila (verde)
+			PackOrange.MapEntry: Mochila (laranja)
+			PackPink.MapEntry: Mochila (rosa)
+			PackPurple.MapEntry: Mochila (roxa)
+			PackRed.MapEntry: Mochila (vermelha)
+			PackWhite.MapEntry: Mochila (branca)
+			PackYellow.MapEntry: Mochila (amarela)
+			PortableStation.MapEntry: Estação portátil
 		}
 	}
 }

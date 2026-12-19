@@ -1,6 +1,25 @@
 #
 Mods: {
 	VacuumBags: {
+		RecipeGroups: {
+			AnyBossTrophy: "Dowolne trofeum bossa"
+			AnyBossBag: "Dowolna torba ze skarbami bossa"
+			AnyBanner: "Dowolny sztandar"
+		}
+
+		TrashSale: {
+			Price: Cena sprzedaży stosu: {0}
+			Preview:
+				'''
+				Szacowany przychód: {1} (liczba stosów: {0})
+				Ulubione: {2} · Niesprzedawalne: {3}
+				'''
+			Result: Sprzedane stosy: {0}. Przychód: {1}. Zachowane niesprzedane stosy: {2}.
+			Favorite: Ulubiony, zostanie zachowany
+			Unsellable: Nie można sprzedać, zostanie zachowany
+			Zero: 0 miedzi
+		}
+
 		Configs: {
 			BagsClientConfig: {
 				BagStorageOptions: Opcje przechowywania toreb
@@ -295,7 +314,7 @@ Mods: {
 					Automatycznie przechowuje banery.
 					Gdy znajdziesz się w ekwipunku, zawartość torby będzie dostępna do wytworzenia.
 					Kliknij prawym przyciskiem myszy, aby otworzyć torbę.
-					Torba domyślnie zapewnia do 3 efektów sztandarów, gdy znajduje się w ekwipunku.
+					Domyślnie torba w ekwipunku zapewnia efekty wszystkich przechowywanych sztandarów.
 					Po umieszczeniu domyślnie zapewnia wszystkie efekty banerów, ale w normalnym zakresie banerów. Każda torba banerowa ma taki sam ekwipunek.
 					Wybierając premie do banerów, które chcesz otrzymać, banery zostaną zignorowane, jeśli masz je już w pobliżu.
 					Tło sztandarów jest żółte, gdy worek sztandarów zapewnia wzmocnienie.
@@ -304,13 +323,13 @@ Mods: {
 			}
 
 			BossBag: {
-				DisplayName: Torba szefa
+				DisplayName: Torba na łupy z bossów
 				Tooltip:
 					'''
-					Automatycznie przechowuje torby z bossami, trofea, posągi bossów i kosmetyczne dropy z bossów.
+					Automatycznie zbiera torby ze skarbami, trofea, posągi bossów i przedmioty kosmetyczne z bossów.
 					Gdy znajdziesz się w ekwipunku, zawartość torby będzie dostępna do wytworzenia.
 					Kliknij prawym przyciskiem myszy, aby otworzyć torbę.
-					Używa listy kontrolnej szefa, aby dodać zmodyfikowane elementy do dozwolonych przedmiotów, jeśli jest ona włączona.
+					Po włączeniu moda Boss Checklist torba przyjmuje też przedmioty z bossów z innych modów.
 					'''
 			}
 
@@ -326,7 +345,7 @@ Mods: {
 			}
 
 			CalamitousCauldron: {
-				DisplayName: Nieszczęsny Kocioł
+				DisplayName: Kocioł nieszczęść
 				Tooltip:
 					'''
 					Automatycznie przechowuje przedmioty z Calamity.
@@ -339,7 +358,7 @@ Mods: {
 				DisplayName: Ziemna Piramida
 				Tooltip:
 					'''
-					Automatycznie przechowuje przedmioty z Sekretów Cieni.
+					Automatycznie przechowuje przedmioty z Secrets of the Shadows.
 					Gdy znajdziesz się w ekwipunku, zawartość torby będzie dostępna do wytworzenia.
 					Kliknij prawym przyciskiem myszy, aby otworzyć torbę.
 					'''
@@ -349,7 +368,7 @@ Mods: {
 				DisplayName: Esencja zgromadzenia
 				Tooltip:
 					'''
-					Automatycznie przechowuje przedmioty z Stars Above.
+					Automatycznie przechowuje przedmioty z The Stars Above.
 					Gdy znajdziesz się w ekwipunku, zawartość torby będzie dostępna do wytworzenia.
 					Kliknij prawym przyciskiem myszy, aby otworzyć torbę.
 					'''
@@ -459,7 +478,7 @@ Mods: {
 			}
 
 			PackBlack: {
-				DisplayName: Opakowanie (czarne)
+				DisplayName: Plecak (czarny)
 				Tooltip:
 					'''
 					Automatycznie przechowuje przedmioty znajdujące się już w torbie.
@@ -469,7 +488,7 @@ Mods: {
 			}
 
 			PackBlue: {
-				DisplayName: Pakiet (niebieski)
+				DisplayName: Plecak (niebieski)
 				Tooltip:
 					'''
 					Automatycznie przechowuje przedmioty znajdujące się już w torbie.
@@ -479,7 +498,7 @@ Mods: {
 			}
 
 			PackBrown: {
-				DisplayName: Opakowanie (brązowy)
+				DisplayName: Plecak (brązowy)
 				Tooltip:
 					'''
 					Automatycznie przechowuje przedmioty znajdujące się już w torbie.
@@ -489,7 +508,7 @@ Mods: {
 			}
 
 			PackGray: {
-				DisplayName: Opakowanie (szary)
+				DisplayName: Plecak (szary)
 				Tooltip:
 					'''
 					Automatycznie przechowuje przedmioty znajdujące się już w torbie.
@@ -499,7 +518,7 @@ Mods: {
 			}
 
 			PackGreen: {
-				DisplayName: Opakowanie (zielone)
+				DisplayName: Plecak (zielony)
 				Tooltip:
 					'''
 					Automatycznie przechowuje przedmioty znajdujące się już w torbie.
@@ -509,7 +528,7 @@ Mods: {
 			}
 
 			PackOrange: {
-				DisplayName: Opakowanie (pomarańczowe)
+				DisplayName: Plecak (pomarańczowy)
 				Tooltip:
 					'''
 					Automatycznie przechowuje przedmioty znajdujące się już w torbie.
@@ -519,7 +538,7 @@ Mods: {
 			}
 
 			PackPink: {
-				DisplayName: Opakowanie (różowe)
+				DisplayName: Plecak (różowy)
 				Tooltip:
 					'''
 					Automatycznie przechowuje przedmioty znajdujące się już w torbie.
@@ -529,7 +548,7 @@ Mods: {
 			}
 
 			PackPurple: {
-				DisplayName: Opakowanie (fioletowe)
+				DisplayName: Plecak (fioletowy)
 				Tooltip:
 					'''
 					Automatycznie przechowuje przedmioty znajdujące się już w torbie.
@@ -539,7 +558,7 @@ Mods: {
 			}
 
 			PackRed: {
-				DisplayName: Opakowanie (czerwone)
+				DisplayName: Plecak (czerwony)
 				Tooltip:
 					'''
 					Automatycznie przechowuje przedmioty znajdujące się już w torbie.
@@ -549,7 +568,7 @@ Mods: {
 			}
 
 			PackWhite: {
-				DisplayName: Opakowanie (białe)
+				DisplayName: Plecak (biały)
 				Tooltip:
 					'''
 					Automatycznie przechowuje przedmioty znajdujące się już w torbie.
@@ -559,7 +578,7 @@ Mods: {
 			}
 
 			PackYellow: {
-				DisplayName: Opakowanie (żółte)
+				DisplayName: Plecak (żółty)
 				Tooltip:
 					'''
 					Automatycznie przechowuje przedmioty znajdujące się już w torbie.
@@ -587,13 +606,13 @@ Mods: {
 					Automatycznie przechowuje stacje rzemieślnicze i stacje wzmacniające.
 					Gdy zawartość stacji znajduje się w twoim ekwipunku, możesz ją wytworzyć.
 					Kliknij prawym przyciskiem myszy, aby otworzyć stację.
-					Stacja przenośna, znajdująca się w twoim ekwipunku, domyślnie zapewnia maksymalnie 1 stację do wytwarzania.
+					Domyślnie przenośna stacja w ekwipunku pozwala korzystać ze wszystkich przechowywanych stacji rzemieślniczych.
 					Po umieszczeniu domyślnie udostępnia wszystkie twoje stanowiska do wytwarzania, ale w normalnym zasięgu płytek. Każda stacja przenośna udostępnia swoje zasoby.
 					Tło stacji jest żółte, gdy są one udostępniane do tworzenia przez Stację Przenośną.
 					Tło jest fioletowe, jeśli w pobliżu znajduje się już stacja tego typu, jednak podczas wybierania stacje, w pobliżu których się znajdujesz, nie zostaną automatycznie pominięte
 					stacje ze Stacji Przenośnej, ponieważ więcej niekoniecznie znaczy lepiej w przypadku przepisów rzemieślniczych.
 
-					Stacja przenośna, znajdująca się w twoim ekwipunku, domyślnie zapewnia ci maksymalnie 1 wzmocnienie stacji.
+					Domyślnie w ekwipunku zapewnia wszystkie przechowywane wzmocnienia pasywne. Działają tylko świece oznaczone jako ulubione.
 					Po umieszczeniu domyślnie zapewnia wszystkie twoje pasywne wzmocnienia stacji wzmocnień, ale w normalnym zakresie wzmocnień.
 					Przedmioty zapewniające wzmocnienie będą jasnozielone. Wzmocnienia, które już posiadasz z pobliskich pól, zostaną pominięte i będą miały fioletowe tło.
 
@@ -650,15 +669,13 @@ Mods: {
 					Służy do automatycznej sprzedaży przedmiotów.
 					Gdy znajdziesz się w ekwipunku, zawartość torby będzie dostępna do wytworzenia.
 					Kliknij prawym przyciskiem myszy, aby otworzyć torbę.
-					Kosz na śmieci działa jak inne torby, ale z kilkoma wyjątkami:
-					Pomieści tylko 1 przedmiot każdego typu.
-					Jeśli przedmiot zostanie dodany do kosza, gdy w puszce znajduje się już przedmiot tego samego typu, nowy zostanie sprzedany.
-					Przycisk Wyczyść kosz powoduje sprzedaż wszystkich elementów w koszu, które nie są dodane do ulubionych.
+					Automatycznie sprzedaje powtarzające się stosy i zachowuje pierwszy stos każdego rodzaju.
+					Najedź na przedmiot lub przycisk sprzedaży, aby zobaczyć cenę. Ulubione i niesprzedane przedmioty pozostają w koszu.
 					'''
 			}
 
 			WallEr: {
-				DisplayName: Murarz dołowy
+				DisplayName: Wall-Er
 				Tooltip:
 					'''
 					Automatycznie przechowuje materiały ścienne (ściany, płoty, belki itp.)
@@ -669,36 +686,36 @@ Mods: {
 			}
 
 			OreBag: {
-				// DisplayName: Ore Bag
-				// Tooltip: ""
+				DisplayName: Torba na rudy
+				Tooltip: ""
 			}
 		}
 
 		Tiles: {
-			// BagBlack.MapEntry: Bag Black
-			// BagBlue.MapEntry: Bag Blue
-			// BagBrown.MapEntry: Bag Brown
-			// BagGray.MapEntry: Bag Gray
-			// BagGreen.MapEntry: Bag Green
-			// BagOrange.MapEntry: Bag Orange
-			// BagPink.MapEntry: Bag Pink
-			// BagPurple.MapEntry: Bag Purple
-			// BagRed.MapEntry: Bag Red
-			// BagWhite.MapEntry: Bag White
-			// BagYellow.MapEntry: Bag Yellow
-			// BannerBag.MapEntry: Banner Bag
-			// PackBlack.MapEntry: Pack Black
-			// PackBlue.MapEntry: Pack Blue
-			// PackBrown.MapEntry: Pack Brown
-			// PackGray.MapEntry: Pack Gray
-			// PackGreen.MapEntry: Pack Green
-			// PackOrange.MapEntry: Pack Orange
-			// PackPink.MapEntry: Pack Pink
-			// PackPurple.MapEntry: Pack Purple
-			// PackRed.MapEntry: Pack Red
-			// PackWhite.MapEntry: Pack White
-			// PackYellow.MapEntry: Pack Yellow
-			// PortableStation.MapEntry: Portable Station
+			BagBlack.MapEntry: Torba (czarna)
+			BagBlue.MapEntry: Torba (niebieska)
+			BagBrown.MapEntry: Torba (brązowa)
+			BagGray.MapEntry: Torba (szara)
+			BagGreen.MapEntry: Torba (zielona)
+			BagOrange.MapEntry: Torba (pomarańczowa)
+			BagPink.MapEntry: Torba (różowa)
+			BagPurple.MapEntry: Torba (fioletowa)
+			BagRed.MapEntry: Torba (czerwona)
+			BagWhite.MapEntry: Torba (biała)
+			BagYellow.MapEntry: Torba (żółta)
+			BannerBag.MapEntry: Torba na sztandary
+			PackBlack.MapEntry: Plecak (czarny)
+			PackBlue.MapEntry: Plecak (niebieski)
+			PackBrown.MapEntry: Plecak (brązowy)
+			PackGray.MapEntry: Plecak (szary)
+			PackGreen.MapEntry: Plecak (zielony)
+			PackOrange.MapEntry: Plecak (pomarańczowy)
+			PackPink.MapEntry: Plecak (różowy)
+			PackPurple.MapEntry: Plecak (fioletowy)
+			PackRed.MapEntry: Plecak (czerwony)
+			PackWhite.MapEntry: Plecak (biały)
+			PackYellow.MapEntry: Plecak (żółty)
+			PortableStation.MapEntry: Przenośne stanowisko
 		}
 	}
 }

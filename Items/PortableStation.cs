@@ -344,12 +344,12 @@ namespace VacuumBags.Items
 			$"Automatically stores crafting stations and buff stations.\n" +
 			$"When in your inventory, the contents of the station are available for crafting.\n" +
 			$"Right click to open the station.\n" +
-			$"When in your inventory, the Portable Station provides up to {BagsServerConfig.PortableStationNumberOfCraftingStationsInInventoryDefault} station for crafting by default.\n" +
+			$"By default, carrying the Portable Station lets you craft using all stored crafting stations.\n" +
 			$"When placed, it provides all of your stations for crafting by default, but in the normal tile range.  Each Portable Station shares it's inventory.\n" +
 			$"The background of stations is yellow when they are being provided for crafting by the Portable Station.\n" +
 			$"The background is purple if there is already that type of station nearby, however it will not automatically skip stations you are near when selecting\n" +
 			$"stations from the Portable Station because more is not necessarily better with crafting recipes.\n\n" +
-			$"When in your inventory, the Portable station provides up to {BagsServerConfig.PortableStationNumberOfPassiveBuffStationsInInventoryDefault} buff station buffs to you by default.\n" +
+			$"By default, carrying it grants all stored passive buffs. Candles only take effect when favorited.\n" +
 			$"When placed, it provides all of your passive buff station buffs by default, but in the normal buff range.\n" +
 			$"Items that are providing their buff will be bright green.  Buffs that you already have from nearby tiles will be skipped and have a purple background.\n\n" +
 			$"Opening the table while it is placed will make you interact with all of the activate buff stations, causing you to gain their buffs.";

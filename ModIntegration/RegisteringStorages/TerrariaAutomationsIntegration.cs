@@ -1,29 +1,29 @@
-﻿using androLib;
+using androLib;
 using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Runtime.CompilerServices;
-using System.Text;
-using System.Threading.Tasks;
+using System.Reflection;
+using Terraria;
 using Terraria.ModLoader;
 using VacuumBags.Items;
 
 namespace VacuumBags.ModIntegration.RegisteringStorages {
-	[JITWhenModsEnabled(AndroMod.terrariaAutomationsModName)]
 	public class TerrariaAutomationsIntegration {
-		[MethodImpl(MethodImplOptions.NoInlining)]
 		public static void Load() {
-			if (!AndroMod.terrariaAutomationsModEnabled)
+			// Resolve the optional API at runtime so local builds don't require its .tmod.
+			if (!ModLoader.TryGetMod(AndroMod.terrariaAutomationsModName, out Mod automation))
 				return;
 
-			RegisterPipesStorage();
-		}
+			Type tileData = automation.Code.GetType("TerrariaAutomations.TileData.TA_TileData");
+			MethodInfo register = tileData?.GetMethod("RegisterAdditionalPipeInventory",
+				BindingFlags.Public | BindingFlags.Static, null, new[] { typeof(Func<Item[]>) }, null);
+			if (register == null) {
+				ModContent.GetInstance<VacuumBags>().Logger.Warn("TerrariaAutomations pipe inventory API unavailable.");
+				return;
+			}
 
-		[MethodImpl(MethodImplOptions.NoInlining)]
-		private static void RegisterPipesStorage() {
-			TerrariaAutomations.TileData.TA_TileData.RegisterAdditionalPipeInventory(() => StorageManager.GetItems(MechanicsToolbelt.Instance.BagStorageID));
-			MechanicsToolbelt.AdditonalDevWhitelistItems.Add(() => TerrariaAutomations.Items.Pipe.PipeType);
-			MechanicsToolbelt.AdditonalDevWhitelistItems.Add(() => TerrariaAutomations.Items.PipeWrench.PipeWrenchType);
+			Func<Item[]> inventory = () => StorageManager.GetItems(MechanicsToolbelt.Instance.BagStorageID);
+			register.Invoke(null, new object[] { inventory });
+			MechanicsToolbelt.AdditonalDevWhitelistItems.Add(() => automation.Find<ModItem>("Pipe").Type);
+			MechanicsToolbelt.AdditonalDevWhitelistItems.Add(() => automation.Find<ModItem>("PipeWrench").Type);
 		}
 	}
 }

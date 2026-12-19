@@ -104,39 +104,58 @@ namespace VacuumBags.Items
 			return ((IBagModItem)this).BagContainsItem(item);
 		};
 		public static void ClearTrash(BagUI bagUI) {
-			Item[] inv = bagUI.MyStorage.Items;
-			bool trashedAny = false;
-			for (int i = 0; i < inv.Length; i++) {
-				ref Item item = ref inv[i];
-				if (item.NullOrAir())
+			if (Main.netMode == NetmodeID.Server || bagUI != StorageManager.BagUIs[Instance.BagStorageID])
+				return;
+
+			long earned = 0;
+			int sold = 0, kept = 0;
+			foreach (Item item in bagUI.MyInventory) {
+				if (item.NullOrAir() || item.favorited)
 					continue;
 
-				if (TryTrashItem(ref item))
-					trashedAny = true;
+				if (TryTrashItem(item, out long price)) {
+					sold++;
+					earned += price;
+				}
+				else {
+					kept++;
+				}
 			}
 
-			if (trashedAny) {
+			if (sold > 0) {
 				SoundEngine.PlaySound(SoundID.Coins);
 				Recipe.FindRecipes(true);
 			}
+
+			Main.NewText(TrashSaleUI.Text("Result", sold, TrashSaleUI.Money(earned), kept));
 		}
-		public static readonly Item[] trashInventory = new Item[0];
+
+		public static readonly Item[] trashInventory = Array.Empty<Item>();
 		private static bool CanTrash(Item item) => !item.favorited && PlayerLoader.CanSellItem(Main.LocalPlayer, null, trashInventory, item);
-		private static bool TryTrashItem(ref Item item) {
-			if (!CanTrash(item))
-				return false;
 
-			TrashItem(ref item, Main.LocalPlayer);
+		// Match Player.SellItem: round each unit before multiplying and honor shop buyback.
+		internal static long SalePrice(Item item) {
+			if (item.NullOrAir() || !CanTrash(item))
+				return 0;
 
-			return true;
+			Main.LocalPlayer.GetItemExpectedPrice(item, out long value, out long buyPrice);
+			if (value <= 0)
+				return 0;
+
+			long unit = Math.Max(1L, value / 5);
+			int buyback = Math.Clamp(Main.shopSellbackHelper.GetAmount(item), 0, item.stack);
+			return unit * (item.stack - buyback) + buyPrice * buyback;
 		}
-		private static void TrashItem(ref Item item, Player player) {
-			player.SellItem(item);
+
+		private static bool TryTrashItem(Item item, out long price) {
+			price = SalePrice(item);
+			Player player = Main.LocalPlayer;
+			if (price <= 0 || !player.SellItem(item))
+				return false;
 
 			PlayerLoader.PostSellItem(player, null, trashInventory, item);
 			item.TurnToAir();
-			SoundEngine.PlaySound(SoundID.CoinPickup);
-			Recipe.FindRecipes(true);
+			return true;
 		}
 		private static bool[] itemTracker = null;
 		private static SortedSet<int> itemsAlreadyFound = new();
@@ -148,7 +167,7 @@ namespace VacuumBags.Items
 				return;
 
 			Item[] inv = StorageManager.GetItems(Instance.BagStorageID);
-			if (itemTracker == null)
+			if (itemTracker == null || itemTracker.Length != inv.Length)
 				itemTracker = new bool[inv.Length];
 
 			bool doTrash = false;
@@ -170,6 +189,7 @@ namespace VacuumBags.Items
 			}
 
 			if (doTrash) {
+				bool sold = false;
 				itemsAlreadyFound.Clear();
 				for (int i = 0; i < inv.Length; i++) {
 					ref Item item = ref inv[i];
@@ -177,9 +197,15 @@ namespace VacuumBags.Items
 						continue;
 
 					if (!itemsAlreadyFound.Add(item.type)) {
-						if (TryTrashItem(ref item))
+						if (TryTrashItem(item, out _)) {
 							itemTracker[i] = false;
+							sold = true;
+						}
 					}
+				}
+				if (sold) {
+					SoundEngine.PlaySound(SoundID.CoinPickup);
+					Recipe.FindRecipes(true);
 				}
 			}
 		}
@@ -190,10 +216,8 @@ namespace VacuumBags.Items
 			$"Used to automatically sell items.\n" +
 			$"When in your inventory, the contents of the bag are available for crafting.\n" +
 			$"Right click to open the bag.\n" +
-			$"The trash can acts like other bags but with a few exceptions:\n" +
-			$"It will only hold 1 item of each type.\n" +
-			$"If an item is added to the trash can when there is already one of the same type in the can, the new one will be sold.\n" +
-			$"The Clear Trash button will sell all items in the trash can that are not favorited.";
+			$"Automatically sells duplicate stacks, keeping the first stack of each type.\n" +
+			$"Hover over an item or the sell button to preview prices. Favorites and failed sales stay in the trash can.";
 		public override string Artist => "@kingjoshington";
 		public override string Designer => "andro951";
 

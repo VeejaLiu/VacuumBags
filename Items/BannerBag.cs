@@ -144,7 +144,7 @@ namespace VacuumBags.Items
 			$"Automatically stores banners.\n" +
 			$"When in your inventory, the contents of the bag are available for crafting.\n" +
 			$"Right click to open the bag.\n" +
-			$"The bag provides up to {BagsServerConfig.BannerBagNumberOfBannersInInventoryDefault} banner effects by default when in your inventory.\n" +
+			$"By default, carrying the bag grants all stored banner effects.\n" +
 			$"When placed, it provides all of your banner effects by default, but in the normal banner range.  Each banner bag shares it's inventory.\n" +
 			$"When selecting banner buffs to give you, banners will be ignored if you already have them nearby.\n" +
 			$"The background of banners is yellow when there buff is being granted by the banner bag.\n" +
